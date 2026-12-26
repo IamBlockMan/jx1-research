@@ -49,6 +49,7 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 - [Kỳ Trân Các](kinh-te-xa-hoi/ky-tran-cac.md)
 - [Bang hội](kinh-te-xa-hoi/bang-hoi.md)
 - [Kênh chat](kinh-te-xa-hoi/kenh-chat.md)
+- [Biểu tượng cảm xúc khi chat](kinh-te-xa-hoi/bieu-tuong-chat.md)
 - [Cách đặt tên nhân vật](kinh-te-xa-hoi/dat-ten-nhan-vat.md)
 - [Vòng sáng và danh hiệu](kinh-te-xa-hoi/vong-sang-danh-hieu.md)
 
