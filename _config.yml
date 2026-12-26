@@ -257,14 +257,20 @@ defaults:
       parent: "Kinh tế và đời sống"
       nav_order: 4
   - scope:
+      path: "kinh-te-xa-hoi/icon-chat.md"
+    values:
+      title: "Icon chat"
+      parent: "Kinh tế và đời sống"
+      nav_order: 5
+  - scope:
       path: "kinh-te-xa-hoi/dat-ten-nhan-vat.md"
     values:
       title: "Cách đặt tên nhân vật"
       parent: "Kinh tế và đời sống"
-      nav_order: 5
+      nav_order: 6
   - scope:
       path: "kinh-te-xa-hoi/vong-sang-danh-hieu.md"
     values:
       title: "Vòng sáng và danh hiệu"
       parent: "Kinh tế và đời sống"
-      nav_order: 6
+      nav_order: 7
