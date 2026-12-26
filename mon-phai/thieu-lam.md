@@ -96,6 +96,30 @@ Thuật ngữ: Sức mạnh = 力量, Thân pháp = 身法, **Sinh khí = 外功
 | Hàng Long Thiếu (chuyên luyện công) | 300–400 SM, còn lại SK | 3 Hàng Long, 20 Quyền, Đao và Côn mỗi nhánh 1, 20 La Hán, 30 Như Lai, 20 Dịch Cân | Chỉ để luyện công. Mạnh ở Tống Kim sơ và trung cấp, gần như vô dụng ở cao cấp | 17173 21/04/2005 |
 | Huyết Thiếu | Toàn bộ vào SK | Hàng Long Huyết Thiếu: 20 Hàng Long, Quyền/Đao/Côn mỗi nhánh 1, 20 La Hán, 30 Như Lai, Long Trảo và Lục Hợp mỗi chiêu 1, dư cộng Dịch Cân | Máu 90+ vượt 10.000. Mạnh khi đánh nhóm, sống bằng phản đòn | 17173 21/04/2005. Phản biện: 17173 27/01/2007[6] |
 
+> **Bổ sung** (nguồn Việt: blog volamtruyenkyfree 10/2009). Hai lộ trình Quyền từ cấp 1 đến 89, luyện bằng Hàng Long Bất Vũ. Điểm khởi đầu: Sức mạnh 35, Thân pháp 25, Sinh khí 25, Nội công 15.
+
+| Cấp | Thiên tấn công | Thiên an toàn |
+|---|---|---|
+| 1–50 | Sức mạnh 280. Hàng Long 20, Quyền Pháp 20, La Hán 9 | Sức mạnh 210, Sinh khí 95. Hàng Long 8, Quyền Pháp 20, La Hán 20 |
+| 51–60 | Sinh khí 75. La Hán 18, Như Lai 1 | Sức mạnh 260. Như Lai 1, Dịch Cân 1, để dành 9 điểm |
+| 61–89 | Còn lại vào Sức mạnh. Như Lai 30 | Còn lại vào Sinh khí. Như Lai 30, Dịch Cân 10 |
+| Hợp với | Lên cấp nhanh, ít máu, ngại gặp Cái Bang | Luyện một mình và PK, lên cấp chậm hơn |
+
+Cùng bài: Long Trảo cần chính xác nên phải có Thân pháp hoặc Bất Động Minh Vương. Ma Ha Vô Lượng thì không cần, cộng Thân pháp cho Đao là phí.
+
+> **Bổ sung** (nguồn Việt: diễn đàn hoaithanh9x, 26/05/2009). Bài này chia Bổng thành ba kiểu, thay vì một kiểu như bảng trên:
+
+- **Luyện công:** Sinh khí 150, Thân pháp 250, còn lại Sức mạnh.
+- **La Hán Tăng** (đỡ đòn, lôi đài, boss): Sức mạnh 110, Thân pháp 210, còn lại Sinh khí.
+- **Đánh đơn:** Sức mạnh 210–260, Thân pháp 200, còn lại Sinh khí.
+- Với Đao, bài khuyên Sức mạnh 300 ở cấp 100–120, 400 ở cấp 120–140 và 450 ở cấp 140–150, thấp hơn mức 600–700 của bài 17173 năm 2007.
+
+> **Bổ sung** (lời kể, kênh YouTube Đức Đại Điểu):
+
+- **Nhịp cộng ngày trước:** cứ hai cấp vào Sức mạnh thì một cấp vào Sinh khí. ([video](https://youtu.be/JkUnzRDW2MQ))
+- **Phản đòn cần cả máu lẫn lực tay.** Tác giả cho rằng dồn hết Sinh khí không làm phản đòn mạnh hơn. Ý này ngược với kiểu Huyết Thiếu. ([video](https://youtu.be/S3Xe9giexBI), bản mobile)
+- **Cộng chéo để sau cùng:** đủ chiêu chính rồi mới cộng Quyền Pháp và Côn Pháp, và dồn đầy một bên trước vì điểm đầu tiên lợi nhất. ([video](https://youtu.be/XqD4WYQhO_g), bản mobile)
+
 **Tẩy tủy và đổi nhánh**:
 
 - Người chơi Trung Quốc năm 2005 khuyên **không** tẩy sang Quyền khi cấp thấp, ít nhất phải 120+. Họ khuyên chỉ nên tẩy sang Huyết Thiếu ở cấp cao.[6]
@@ -115,6 +139,20 @@ Thuật ngữ: Sức mạnh = 力量, Thân pháp = 身法, **Sinh khí = 外功
 | 60–69 | 108 La Hán Trận ở Thiếu Lâm | 52pk 2005; bách khoa 52pk[19][20] |
 | 70–79 | Lâm Du Quan (临渝关), Trường Bạch Sơn | 52pk 2005[19] |
 | 80–90+ | Sa mạc, Phi Thiên Động, Phù Dung Động, Lưỡng Thủy Động, Băng Hà Động. 90+: Sa Mạc Sơn Động 1–3, Tiến Cúc Động, Si Vưu Động, Trường Bạch Nam/Bắc | Bảng chung của 52pk (trang Thiên Vương, áp dụng cho mọi phái)[20] |
+
+> **Bổ sung** (nguồn Việt: blog volamtruyenkyfree 10/2009). Bãi theo người chơi Việt, có vài chỗ khác bảng trên:
+
+| Cấp | Bãi |
+|---|---|
+| 10–17 | Quanh Biện Kinh |
+| 17–27 | Kiếm Các Tây Nam, Kiếm Các Trung Nguyên |
+| 27–37 | Thổ Phỉ, Yến Tử, Bạch Vân, Dược Vương Động |
+| 37–47 | Điểm Thương Động |
+| 47–57 | Thiên Tầm Tháp, Lưu Tiên Động |
+| 57–67 | Thiên Tầm Tháp tầng 3, Hưởng Thủy Động |
+| 67–77 | Lâm Du Quan, Đại Tù Động |
+| 77–8x | Lưỡng Thủy Động (được khen nhiều tiền, đồ tốt) |
+| 8x–9x | Xi Vưu Động |
 
 Về chiêu luyện công: Bổng hợp luyện công nhờ đánh diện rộng. Quyền thường luyện công bằng Hàng Long Bất Vũ vì sau đợt cân bằng 2004, đánh quyền tốn nội lực và chậm.[16] Một người luyện Bổng ở Lưỡng Thủy năm 2004 cho biết đánh quái được khoảng 500–1.200 sát thương mỗi đòn nhưng PK chỉ 0–300.[17]
 
@@ -169,6 +207,23 @@ Ví dụ phối đồ theo ngũ hành (một người chơi trên một forum Vi
 | Ngọc bội | Kháng lôi 28%[29] |
 | Giày | Kháng hỏa 25%, giảm thời gian choáng 30%[29] |
 
+> **Bổ sung** (nguồn Việt: diễn đàn lopk31, 14/05/2007). Bộ đồ ở bảng trên là kiểu không theo ngũ hành trong chính bài này, nay đã rõ ngày đăng. Bài còn hai bộ theo ngũ hành:
+
+| Ô đồ | Đao hệ Kim | Đao hệ Mộc |
+|---|---|---|
+| Vũ khí | Tốc độ xuất chiêu 10 hoặc 30, sát thương vật lý điểm trên 15 | Tốc độ xuất chiêu 10 hoặc 30, có độc sát |
+| Mũ | Kim, kháng độc | Mộc, kháng lôi |
+| Áo | Thổ, giảm thời gian phục hồi 40, kháng băng | Thủy, giảm thời gian phục hồi 40, kháng hỏa |
+| Dây chuyền | Thổ, kháng tất cả trên 10 | Thủy, kháng tất cả trên 10 |
+| Đai | Hỏa, phòng thủ vật lý | Kim, kháng độc |
+| Bao tay | Mộc, kháng lôi | Thổ, kháng băng |
+| Giày | Thủy, kháng hỏa, giảm choáng | Hỏa, phòng thủ vật lý, giảm làm chậm |
+| Nhẫn trên | Thủy, kháng hỏa, giảm choáng | Hỏa, giảm làm chậm |
+| Nhẫn dưới | Hỏa, giảm làm chậm | Kim, sinh lực |
+| Ngọc bội | Mộc, kháng lôi | Thổ, kháng băng |
+
+Blog volamtruyenkyfree (10/2009) mặc gần giống bộ đao hệ Kim, nhưng đội nón Định Quốc lấy phòng thủ và đeo nhẫn An Bang kháng hỏa. Nếu hay gặp Cái Bang thì đổi ngọc bội sang hệ Thủy, tổng kháng hỏa khoảng 145. Kênh Đức Đại Điểu thì khuyên đội mũ hệ Thủy lấy kháng hỏa (lời kể, [video](https://youtu.be/kPzJKT1t0mY) về bản mobile).
+
 **Mốc tốc độ xuất chiêu** theo forum Việt năm 2011: 0, 1, 6, 13, 21, 29, 39, 51, 64, 81, 101, 126, 158, 201, 261, 351%. Tốc độ từ vũ khí cộng với tốc độ từ Như Lai phải chạm mốc mới có tác dụng.[31] Đây là số người chơi tự đo, không phải bảng chính thức.
 
 **Ngựa**: Đao nên cưỡi ngựa. Theo người chơi, ngựa cộng sinh lực, né tránh, tốc độ,[32] và khoảng 1.000 thể lực.[33] Người chơi Trung Quốc năm 2007 nói Đại Bạch Mã cộng 10% kháng tất cả.[4]
@@ -193,6 +248,21 @@ Bài 27/01/2007 cũng khuyên: đừng đứng yên chịu đòn, ngựa là đ�
 - Đánh Ngũ Độc thì mang khoảng 10 bình giải độc. Khi gặp Ngũ Độc mang giày Hoàng Kim, bình đầu tiên để dành, từ lần trúng thứ hai thì mỗi lần trúng uống một bình.
 - Đánh Cái Bang: khi đối thủ uống liền 5 bình "99" rồi quay lại tấn công, bên Đao nên dùng 5 giây đó để chặn đường bằng chiêu.
 - Không tìm được hướng dẫn riêng về bùa cho Thiếu Lâm giai đoạn 2005–2010.
+
+> **Bổ sung** (nguồn Việt: teen9xclub, đăng lại 07/2010):
+
+- **La Hán Trận:** phản theo lượng máu mất, nên kháng càng cao thì phản càng ít. Bài khuyên nhiều máu, kháng vừa đủ để không chết.
+- **Quyền gặp phái đánh rồi chạy:** đừng đuổi theo bằng Hàng Long. Hãy nâng cao Sư Tử Hống để làm choáng.
+- **Đao:** đứng sát đối thủ để Vô Tướng Trảm khó trượt. Người chống Đao thì đi vòng cho Thiếu Lâm cạn nội lực rồi áp sát.
+- **Bổng:** Hoành Tảo Thiên Quân ra đòn chậm nên kém khi đánh đơn, nhưng được cho là khắc Ngũ Độc.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Quyền thời PC:** cưỡi ngựa đánh Hàng Long để làm chậm, đối thủ khựng thì xuống ngựa tung Đạt Ma Độ Giang. ([video](https://youtu.be/JkUnzRDW2MQ))
+- **Gặp Đường Môn Bạo Vũ:** chạy vòng quanh để tiêu không trúng dồn một chỗ và để đối thủ cạn nội lực. ([video](https://youtu.be/7BQp9lDoaoY), bản mobile)
+- **Gặp Côn Lôn, Thúy Yên song đao:** bật được Như Lai Thiên Diệp rồi mới đứng lại đánh. (cùng video)
+- **Gặp Chiến Nhẫn:** chém vài đao rồi chạy, chờ đối thủ hết thể lực mới trụ lại. ([video](https://youtu.be/eb9743E4qqU), bản mobile)
+- **Sư Tử Hống trên lôi đài:** ép đối thủ vào góc rồi mới gầm, đứng giữa sàn dễ hụt. ([video](https://youtu.be/XqD4WYQhO_g), bản mobile)
 
 **Bảng đối đầu cho Đao** (người chơi Trung Quốc, chủ yếu từ bài 24/04/2006; các nguồn khác ghi rõ):
 
@@ -237,6 +307,14 @@ Với **Quyền** và **Bổng**, dữ liệu đối đầu theo từng phái qu
 | Đánh nhóm, công thành | Đỡ đòn và phản đòn. Bạn đánh cặp lý tưởng của Đao Thiếu Lâm là Thúy Yên (bài 2004). Người chơi Việt dùng kiểu Huyết Thiếu hoặc Huyết Tăng để hỗ trợ công thành và lôi đài | 17173 25/03/2004; forum Việt (không rõ ngày)[32][38] |
 | Săn boss | Không tìm được nguồn nào trong giai đoạn 2005–2010. Có một blog Việt gần đây gợi ý Bổng hướng "La Hán Tăng" để săn boss và đánh lôi đài, chưa kiểm chứng | —[15] |
 
+> **Bổ sung** (nguồn Việt: movodanh 12/2007). Về **săn boss**, bài gốc chưa có nguồn. Bài này xếp Thiếu Lâm vào vai kìm chân boss hệ Mộc (Bạch Doanh Doanh, Đường Bất Nhiễm), nhờ máu nhiều và chịu đòn tốt. Thiếu Lâm không có tên trong các đội hình săn Đại Hoàng Kim mà bài nêu.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Săn boss:** tác giả chê Thiếu Lâm rất kém, nhất là Đao. Nên hiểu vai trong bài movodanh là đỡ đòn, không phải gây sát thương. ([video](https://youtu.be/eb9743E4qqU), bản mobile)
+- **Bổng nhiều máu** thường dùng để dẫn đội đi luyện công, tức "kéo xe". ([video](https://youtu.be/b5IR-AZldZA))
+- **Người chỉ huy công thành** hay chọn Thiếu Lâm vì sống lâu, đủ thời gian nhìn trận. (cùng hai video)
+
 ### 8. Thay đổi cân bằng và so sánh Việt Nam – Trung Quốc
 
 | Thời điểm | Sự kiện | Loại nguồn |
@@ -258,6 +336,11 @@ Như vậy, kỹ năng 120 đến Việt Nam chậm hơn Trung Quốc gần 11 t
 - Ở server 9 Trung Quốc năm 2006, một bài viết xếp hạng bốn Thiếu Lâm mạnh nhất server.[42] Có giai thoại: một trong bốn người đó một mình vừa chạy vừa đánh, đưa 7–8 người cấp 130+ về thành khi tranh động Băng Hà.[42]
 - Một người chơi Thiếu Lâm ở server 6 viết kinh nghiệm sau 48 trận Võ Lâm Đại Hội.
 - Không tìm được giai thoại Thiếu Lâm Việt Nam giai đoạn 2005–2010 có nguồn kiểm chứng.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu, nhớ về bản PC):
+
+- Những trận đánh đơn được rủ nhau xem nhiều nhất thường là Thiếu Lâm Quyền, Võ Đang kiếm, Chiến Nhẫn và Thiên Vương. ([video](https://youtu.be/b5IR-AZldZA))
+- Có lời đồn về một lỗi cũ của Quyền: đeo chùy vào rồi tháo ra mà lực tay vẫn giữ mức cao. Chưa có nguồn thời đó xác nhận. ([video](https://youtu.be/JkUnzRDW2MQ))
 
 ## Khuyến nghị
 
@@ -336,3 +419,5 @@ Như vậy, kỹ năng 120 đến Việt Nam chậm hơn Trung Quốc gần 11 t
 43. [Kĩ năng 120 thập đại môn phái](http://hainam.nguyen.free.fr/vltk/skill120/)
 44. [Đại Thừa Như Lai Chú - Kỹ năng Thiếu Lâm phái](https://nubagame.com/thu-vien-vo-lam/ky-nang/dai-thua-nhu-lai-chu-709/)
 45. [Vô Tướng Trảm - Kỹ năng Thiếu Lâm phái](https://nubagame.com/thu-vien-vo-lam/ky-nang/vo-tuong-tram-321/)
+
+**Nguồn của các đoạn Bổ sung:** blog volamtruyenkyfree 30/10/2009 ([cộng điểm và bãi luyện](https://volamtruyenkyfree.blogspot.com/2009/10/cach-tang-ky-nangtiem-nangnoi-luyen-vo_9582.html), [mặc đồ ngũ hành](https://volamtruyenkyfree.blogspot.com/2009/10/cach-mac-o-thieu-lam-ngu-hanh.html)); [lopk31 14/05/2007](https://lopk31.forumvi.com/t42-topic); [hoaithanh9x 26/05/2009](https://hoaithanh9x.forumvi.com/t47-topic); [teen9xclub, đăng lại 07/2010](https://teen9xclub.forumvi.com/t127-topic); [movodanh 09/12/2007](https://movodanh.forumvi.com/t58-topic). Các diễn đàn và blog này chép bài của nhau, không phải nguồn độc lập. Lời kể: kênh YouTube Đức Đại Điểu ([Đao và Quyền](https://youtu.be/JkUnzRDW2MQ), [Bổng](https://youtu.be/b5IR-AZldZA), [chọn nhánh](https://youtu.be/eb9743E4qqU), [phản đòn](https://youtu.be/S3Xe9giexBI), [cộng chéo](https://youtu.be/XqD4WYQhO_g), [liên đấu](https://youtu.be/7BQp9lDoaoY), [Quyền và Bổng sơ cấp](https://youtu.be/kPzJKT1t0mY)).

@@ -134,6 +134,30 @@ Chính người viết thừa nhận đây là mức trung bình cho người m�
 
 Cùng bài, tác giả khuyên: luyện Thương từ cấp 1 đến 80 (hoặc 90) vì đánh nhanh, rồi tẩy sang Chùy khi có bí kíp hoặc chiêu 90; hạn chế tẩy tủy sớm. Sau khi tẩy, luyện chiêu 90 trên đảo tẩy tủy cùng một người đứng chịu đòn và một Nga Mi.
 
+> **Bổ sung** (nguồn Việt: teen9xclub, đăng lại 07/2010). Hai cách cộng Thương khác, không nhắc tới việc tẩy ở cấp 60 như bảng phổ thông:
+
+| Chiêu | Cách 1 | Cách 2 (tác giả nói học từ người chơi Trung Quốc) |
+|---|---|---|
+| Thương Pháp | 20 | 20 |
+| Hồi Phong Lạc Nhạn | 1 | 5 |
+| Tĩnh Tâm Quyết | 5 | Học, chưa cộng |
+| Chùy Pháp, Đao Pháp | Mỗi chiêu 1 | Không nêu |
+| Dương Quan Tam Điệp | 10 | 15 |
+| Kim Chung Tráo | 10 | 5 |
+| Huyết Chiến Bát Phương | 20 | 15 (cấp 74) |
+| Thiên Vương Chiến Ý | 20 (cấp 89) | Phần còn lại |
+| Tiềm năng cấp 90 | 260 Sức mạnh, 138 Thân pháp, 132 Sinh khí | Thân pháp khoảng 160 |
+
+Cả hai tác giả đều **không cộng Đoạn Hồn Thích**, ai thích PK thì cộng thêm. Điều này khác mức 1–3 điểm của Sina 2004.
+
+> **Bổ sung** (lời kể, kênh YouTube Đức Đại Điểu, nhớ về bản PC 2005):
+
+- **Thương sống nhờ chính xác.** Mốc được nhắc là 10.000–11.000, cao hơn mức 7.000 của bảng phổ thông. Đao cũng vậy, thiếu chính xác thì hụt liên tục. ([video](https://youtu.be/fioko5fvyqI))
+- **Chùy chỉ cần khoảng 80 Thân pháp và 1 điểm Tĩnh Tâm**, còn lại vào Sức mạnh và Sinh khí. ([video](https://youtu.be/bp8hn-gsYX4))
+- **Cộng chéo:** Thương Pháp, Đao Pháp và Chùy Pháp cho nhau thêm chính xác và chí mạng. Nên đủ chiêu chính rồi mới cộng. ([video](https://youtu.be/yzY7bXof_Kc))
+- **Đao là nhánh của cấp cao**, vì cần nhiều điểm cộng chéo. Không nên theo Đao từ cấp thấp. (cùng video)
+- **Luyện Đảo Hư Thiên:** nhờ một nhóm Ngũ Độc đứng ếm bùa giảm kháng liên tục lên người. ([video](https://youtu.be/bp8hn-gsYX4))
+
 #### 3d. Mốc cấp 120 trở lên (sgame, viết 2021–2024; phần lớn là bối cảnh máy chủ tư nhân hoặc sau 2010, chỉ để đối chiếu)
 
 | Nhánh và mốc | Tiềm năng | Kỹ năng chính |
@@ -255,6 +279,8 @@ Kingsoft mở hai bộ này ngày 24/7/2004 và gọi là "小黄金" (Hoàng Ki
 - **Tốc độ đánh:** Game chạy 18 khung hình mỗi giây. Cộng đồng truyền tay các mốc tốc độ xuất chiêu 0, 1, 6, 13, 21, 29, 39, 51, 64, 81, 101, 126, 158, 201% (ví dụ 126–157% tương ứng 7 khung hình mỗi đòn). Chỉ số nằm giữa hai mốc thì được tính theo mốc thấp hơn.[31][32][33] Một trang máy chủ tư nhân khuyên phái cận chiến như Thiên Vương nhắm mốc 101%.[34] Chưa tìm được tốc độ gốc chính thức cho từng chiêu Thiên Vương, nên không suy ra số khung hình cụ thể.
 - **Kháng:** Thiên Vương hệ Kim bị hệ Hỏa khắc, nên kháng hỏa là ưu tiên số một.[35] Tiếp theo là kháng lôi (các phái hệ Thổ), giảm làm chậm, giảm choáng, giảm thọ thương, và kháng tất cả nếu đủ tiền.
 
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu): Thiên Vương **không cần tốc độ đánh** trên vũ khí, có dòng hút sinh lực thay vào thì hơn. Ý này ngược với lời khuyên nhắm mốc 101% ở mục này. ([video](https://youtu.be/bp8hn-gsYX4))
+
 #### 5f. Phương án theo ngân sách
 
 | Ngân sách | Gợi ý |
@@ -262,6 +288,12 @@ Kingsoft mở hai bộ này ngày 24/7/2004 và gọi là "小黄金" (Hoàng Ki
 | Ít tiền | Đồ xanh mặc đúng ngũ hành (vũ khí Thủy có băng sát), ưu tiên kháng hỏa và dòng sinh lực; vũ khí hút sinh lực để luyện công |
 | Trung bình | Thêm dây chuyền An Bang (kháng tất cả) và từng món Định Quốc; dùng bộ đủ món để kích toàn bộ dòng ẩn của đồ xanh |
 | Nhiều tiền | Hoàng Kim môn phái đúng nhánh (vũ khí, giày, thắt lưng), dây chuyền Ngự Long, cộng An Bang và Định Quốc để kích dòng ẩn |
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu). Khi đã có An Bang, vì không còn phải lo kích dòng ẩn:
+
+- Vũ khí xanh hệ Thủy (có băng sát, kháng hỏa, choáng): phối thêm ba món Hỏa lấy giảm làm chậm, hai món Thủy lấy giảm choáng, một món Mộc lấy kháng lôi.
+- Vũ khí Hoàng Kim: hai món Hỏa, hai món Thủy, một món Mộc.
+- Chưa có An Bang thì quay lại mặc theo ngũ hành. ([Chùy](https://youtu.be/bp8hn-gsYX4), [Thương và Đao](https://youtu.be/fioko5fvyqI))
 
 ### 6. PK
 
@@ -278,6 +310,21 @@ Kingsoft mở hai bộ này ngày 24/7/2004 và gọi là "小黄金" (Hoàng Ki
 - Đánh phủ đầu ("tiên thủ") với bất kỳ đối thủ nào.
 - Dùng thuần thục khinh công để né các đòn nguy hiểm: Thiên La Địa Võng (Đường Môn), song đao Thúy Yên, Phi Long Tại Thiên (Cái Bang), kiếm Võ Đang.[13]
 - Mang thuốc giải độc khi gặp Ngũ Độc.
+
+> **Bổ sung** (nguồn Việt: teen9xclub, đăng lại 07/2010):
+
+- **Đoạn Hồn Thích** có khoảng đứng khựng sau khi lao. Gần tới nơi thì bấm chạy tiếp hoặc chuyển ngay sang chiêu đánh. Đối thủ đang chạy thì nhắm đón đầu, đừng nhắm vào người.
+- **Truy Tinh Trục Nguyệt** mạnh hơn khi đứng ngang màn hình với đối thủ và đứng ở tầm đầu mũi thương, không dính sát. Bài nêu mốc 10.000 chính xác.
+- **Phá Thiên Trảm:** cộng thêm Thương Pháp để lấy chí mạng và chính xác. Có Nhất Khí Tam Thanh của Côn Lôn thì sát thương theo kịp Thương và Chùy.
+- **La Hán Trận** của đồng đội Thiếu Lâm giúp tăng lực đánh cho Thương và Chùy.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Chùy ăn nhau ở góc đứng.** Chiêu tỏa nhiều tia, đứng đúng góc chéo thì hai hoặc ba tia trúng cùng một người, gọi là "X2", "X3". ([video](https://youtu.be/9GDCRG6kyJA))
+- **Cách vào góc:** để đối thủ đuổi theo, bất ngờ lao Đoạn Hồn ngược lại rồi đánh ngay. Bị dính đòn liên tục thì dùng Đoạn Hồn thoát ra, đừng đứng đổi đòn. (cùng video)
+- **"Thất kích" của Thương:** ghép chiêu 90 với Đoạn Hồn thật nhanh để không bị ngắt nhịp sau mỗi chuỗi đâm. Chính tác giả gọi đây là lỗi game và tả cách bấm không giống nhau giữa các video. ([video](https://youtu.be/-JgnG7cI2Dk))
+- **Chùy gặp Võ Đang kiếm:** thường mất nhiều máu trước, nhưng một lần vào đúng góc là lật kèo. (cùng video)
+- **Chùy gặp Chiến Nhẫn:** gần như không thắng, khớp với bảng dưới. ([video](https://youtu.be/bp8hn-gsYX4))
 
 **Đối đầu với 9 phái** (tổng hợp từ một bài năm 2010 trên teen9xclub và bài Chùy ở mục 3c; đều là ý kiến người chơi):
 
@@ -315,6 +362,15 @@ Kingsoft mở hai bộ này ngày 24/7/2004 và gọi là "小黄金" (Hoàng Ki
 - **Săn boss:** Bài bình luận năm 2006 cho rằng Đảo Hư Thiên định vị Thiên Vương là người giữ chân boss.[36] Một blog năm 2014, ngoài giai đoạn, cho rằng tổ đội săn boss Đại Hoàng Kim hệ Mộc khó thiếu Thiên Vương.[37]
 - **Liên đấu và công thành chiến:** Chưa tìm được tài liệu riêng cho Thiên Vương trong 2005–2010. Mục này còn trống, không suy diễn.
 
+> **Bổ sung** (nguồn Việt: movodanh 12/2007):
+
+- **Đại Hoàng Kim:** đội săn hiếm khi thiếu Thiên Vương, nhất là với boss hệ Mộc (Bạch Doanh Doanh, Đường Bất Nhiễm). Nhận định này đã có từ 2007, sớm hơn blog 2014 nêu trên.
+- **Chùy** được khen sát thương đều khi đánh Đường Bất Nhiễm và Liễu Thanh Thanh.
+- **Bạch Doanh Doanh:** bài tự mâu thuẫn. Một chỗ xếp Thiên Vương đánh tốt nhất, chỗ khác nói độc của boss làm Thiên Vương khó trụ, Thiên Nhẫn và Cái Bang gây sát thương nhiều hơn.
+- **Tiểu Hoàng Kim:** Thiên Vương còn lo bảo vệ đội và hạ người của đội khác.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu, nhớ về bản PC): Thiên Vương mạnh khi đấu đơn và liên đấu, còn lao vào hỗn chiến thì chết sớm. Ý này ngược với lời khen Chùy là "ông vua chiến trường". ([video](https://youtu.be/uHMs-FvqUCA))
+
 ### 8. Thay đổi cân bằng 2003–2011, so sánh TQ và VN
 
 | Thời điểm | Trung Quốc (Kingsoft) | Việt Nam (VinaGame) |
@@ -327,6 +383,8 @@ Kingsoft mở hai bộ này ngày 24/7/2004 và gọi là "小黄金" (Hoàng Ki
 | 23/08/2007 | 52pk đăng tư liệu "Hoàng Kim đồ phổ" (黄金图谱) để chế tạo đồ Hoàng Kim[38] | — |
 | 2007 | — | Phiên bản Tình Nghĩa Giang Hồ mang chiêu 120 về VN (Thanh Niên ghi dự kiến 11/6/2007, Znews ghi phát hành từ 10/6/2007); Thanh Niên dự đoán Thiên Vương sẽ "trâu" hơn |
 | 08/2011 | Chiêu 150 (ngoài giai đoạn) | Chưa tìm được ngày |
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu). Chùy đánh được "X3" ở bản Công Thành Chiến và Sơn Hà Xã Tắc, tới Tình Nghĩa Giang Hồ thì chỉ còn "X2". Chưa tìm được thông báo chính thức. ([video](https://youtu.be/3lMqFoRUn0U))
 
 **Tin đồn đã bị bác bỏ:** Trước khi chiêu 120 ra mắt, tin đồn rằng chiêu 120 của Thiên Vương là "恶魔之瞳" (Ác Ma Chi Đồng) lan truyền ở cả hai phía. Bên Trung có trên Sina iAsk ("被动技能，生命上限增加50%，增加火防御30%"); bên Việt có trên một diễn đàn người chơi, kèm ghi chú "chỉ là thông số dự kiến, chưa ra thông báo chính thức". Tên chính thức là 倒虚天 (Đảo Hư Thiên).[15][39][40][41]
 
@@ -427,3 +485,5 @@ Theo bài năm 2010, Thiếu Lâm có lợi thế đầu game. Thiên Vương Ch
 43. [2GAME.VN](https://2game.vn/9-dai-gia-bat-tu-trong-lich-su-vo-lam-truyen-ky-viet-nam-phan-2-post19601.html)
 44. [9 đại gia bất tử trong lịch sử Võ Lâm Truyền Kỳ Việt Nam](https://www.dan47.info/2017/09/9-ai-gia-bat-tu-trong-lich-su-vo-lam.html)
 45. [120级技能详解 - 武功技能 - 剑侠情缘网络版 - 金山游戏官方论坛 - 金山逍遥Xoyo.Com](https://jx.bbs.xoyo.com/forum.php?mod=viewthread&tid=23224153)
+
+**Nguồn của các đoạn Bổ sung:** teen9xclub, đăng lại 06/07/2010 ([Thiên Vương toàn tập](https://teen9xclub.forumvi.com/t121-topic), [kỹ năng PK các phái](https://teen9xclub.forumvi.com/t127-topic)); [movodanh 09/12/2007](https://movodanh.forumvi.com/t58-topic). Các diễn đàn này chép bài của nhau, không phải nguồn độc lập. Lời kể: kênh YouTube Đức Đại Điểu ([Chùy](https://youtu.be/bp8hn-gsYX4), [Thương và Đao](https://youtu.be/fioko5fvyqI), [góc đánh của Chùy](https://youtu.be/9GDCRG6kyJA), [chọn nhánh](https://youtu.be/-JgnG7cI2Dk), [sơ cấp](https://youtu.be/yzY7bXof_Kc), [bản gốc 2005](https://youtu.be/uHMs-FvqUCA), [chọn phái](https://youtu.be/3lMqFoRUn0U)). Các video quay trên bản mobile, chỉ lấy cách chơi và phần tác giả nhớ về bản PC.

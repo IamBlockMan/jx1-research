@@ -59,6 +59,10 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 - Số trong ngoặc vuông như [3] ứng với mục **Nguồn** ở cuối bài. Một số link đã bỏ vì dẫn tới máy chủ riêng hoặc có thông tin cá nhân.
 - Các bài được soạn với sự hỗ trợ của AI rồi đối chiếu lại, nên vẫn có thể sai.
 
+## Cảm ơn
+
+Các đoạn ghi **Bổ sung** dựa nhiều vào bài sưu tầm trên teen9xclub, movodanh, blog volamtruyenkyfree và Phú Xuân Huế, cùng kênh YouTube [Đức Đại Điểu](https://www.youtube.com/@DucDaiDieu). Bài gốc tiếng Trung chủ yếu từ 17173, 52pk và Sina.
+
 ## Đang soạn
 
 Nhiệm vụ môn phái, tốc độ lên cấp.

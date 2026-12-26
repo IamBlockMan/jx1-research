@@ -99,11 +99,22 @@ Mốc Sức mạnh 260 cũng là yêu cầu của áo Tê Hoàng Tuệ Tâm Khin
 
 SGame đưa ba thứ tự cộng: dồn tầng 1 trước (Phong Hoa, Mục Dã), dồn tầng 2 trước (Song Đao, Vũ Đả Lê Hoa), hoặc hỗn hợp (Mục Dã và Song Đao trước).[6] Fujigame gợi ý cách cộng thiên săn boss: Đao Pháp 20, Vũ Đả Lê Hoa 1, Trấn phái 30, Mục Dã 18, Băng Tung Vô Ảnh 20, Tuyết Ảnh 20.[19]
 
+> **Bổ sung** (17173, 6/2006, một Thúy Yên cấp 89 chuyên Tống Kim trung cấp), **khác với bảng trên**:
+
+- **Vũ Đả Lê Hoa chỉ 1 điểm**, không cộng tối đa. Điểm dồn vào Đao Pháp 20, Trấn phái 30, Tuyết Ảnh (19 là đủ nếu chưa có đao Hoàng Kim), còn lại cho Mục Dã. Đầy Mục Dã rồi mới tới Thúy Yên Song Đao để tăng đòn sen. ([17173](https://news.17173.com/z/jx/content/2006-06-25/1151204651.shtml))
+- **Vì sao giữ sen:** sen nổ chồng lên nhau, đánh càng nhanh càng chồng dày. Tác giả coi đây mới là đòn giết người.
+
 **Song Đao (nội công)**
 
 - **Điểm tiềm năng: các nguồn mâu thuẫn.** SGame (và một trang máy chủ riêng chép lại) khuyên Sức mạnh 210, còn lại Sinh khí.[20] Mốc 210 là đủ mặc đồ, vì Bích Hải Uyên Ương Liên Hoàn Đao yêu cầu Sức mạnh 160. Một trang máy chủ riêng khác thì khuyên Nội công 70%, Sinh khí 30%.[18] Người chơi TQ (Sina 2005) kể đã lỡ cộng 110 Nội công lúc mới chơi.[3] Khuyến nghị của bài: cộng đủ Sức mạnh để mặc đồ, Sinh khí là chính, và chỉ thêm Nội công nếu thiếu nội lực.
 - **Kỹ năng.** Trấn phái 30, Song Đao, Bích Hải Triều Sinh 20, Băng Tâm Tiên Tử, Tuyết Ảnh 20.[19] Chuỗi hỗ trợ: Phong Quyển Tàn Tuyết cộng 115%, Bích Hải cộng 70%, Phù Vân Tán Tuyết cộng 100% cho tầng 2 (SGame, khớp với 17173).
 - SGame khuyên người chơi Song Đao "để dành đường lui chuyển sang Đơn Đao", vì sát thương thấp và lên cao càng vất vả.
+
+> **Bổ sung** (17173 2006–2007 và lời kể):
+
+- **Song Đao gần như biến mất ở TQ.** Bài tháng 6/2006 nói phái đã mất hẳn nhánh nội vì quá tốn nội lực, bài tháng 1/2007 gọi nhánh này hiếm hơn cả của quý. ([6/2006](https://news.17173.com/z/jx/content/2006-06-25/1151204651.shtml), [1/2007](https://news.17173.com/z/jx/content/2007-01-12/1168569964.shtml))
+- **Ở Việt Nam cũng vì nội lực** (lời kể, [video](https://youtu.be/eEfYg5tsG_U)): chiêu 90 của Song Đao đánh rất đau từ thời đầu, nhưng bình nội lực không theo kịp nên ít người dám chơi. Khác với nhận xét "yếu khi PK" của người chơi TQ ở phần Tóm tắt.
+- **Thứ tự cộng** (lời kể, [video](https://youtu.be/mQds_WyJlPw)): Trấn phái, Tuyết Ảnh, Bích Hải và Phong Quyển trước, Phù Vân sau, Thúy Yên Song Đao để cuối cùng.
 
 **Tẩy tủy và đổi nhánh.** Một bài 17173 năm 2006 có nhắc việc "thử ở Tẩy Tủy Đảo" (洗髓岛).[7] Chưa tìm được quy định chính thức về số lần hay chi phí tẩy tủy của bản PC ở Việt Nam giai đoạn 2005–2010.
 
@@ -112,6 +123,8 @@ SGame đưa ba thứ tự cộng: dồn tầng 1 trước (Phong Hoa, Mục Dã)
 - Bãi luyện theo SGame: cấp 10–17 quanh Biện Kinh, 17–27 Kiếm Các, 27–37 Thổ Phỉ, Yến Tử hoặc Bạch Vân Động, 37–47 Điểm Thương Động, 47–57 Thiên Tầm Tháp hoặc Lưu Tiên Động, 57–67 Thiên Tầm Tháp tầng 3 hoặc Hưởng Thủy Động, 67–77 Lâm Du Quan hoặc Đại Tù Động, 77–8x Lưỡng Thủy Động, 8x–9x Xi Vưu Động.
 - Chiêu luyện công: Đơn Đao dùng Vũ Đả Lê Hoa cho tới khi có Mục Dã và chiêu 90. Song Đao dùng Bích Hải Triều Sinh; SGame gọi đây là "chiêu cày cấp chính", sát thương lớn nhất khi đứng sát quái.
 - Vũ khí luyện công: đao hút nội. 52pk (2004) cho rằng Đơn Đao có lợi thế vì dùng được mọi loại đao ngoại có hút nội hoặc tốc độ đánh.
+
+> **Bổ sung** (17173, 6/2006): một Đơn Đao cấp 89 kể đã mở liền 102 rương ở Thiên Bảo Khố mà gần như không uống bình, nhờ đao Hỏa có tốc độ xuất chiêu 30, hút sinh lực 6 và hút nội lực 4. Giới hạn lúc đó là độ bền đồ chứ không phải thuốc. ([17173](https://news.17173.com/z/jx/content/2006-06-25/1151204651.shtml))
 
 ### E. Trang bị
 
@@ -160,6 +173,12 @@ Chỉ số An Bang và Định Quốc ở bản Việt Nam sau này (ví dụ c�
 - **Phương án đắt tiền:** cầm Tê Hoàng Phụng Nghi Đao, đeo nhẫn Thúy Ngọc, thêm bao tay hoặc đai Tê Hoàng. Phần còn lại dùng Định Quốc hoặc An Bang để kích hoạt thuộc tính ẩn. Trong một bài trên Sina (19/5/2005), một người chơi nội Thúy Yên kể bộ PK của mình là "trọn bộ Định Quốc cộng hai món Hoàng Kim lớn".[3]
 - **Ngựa:** không tìm được nguồn riêng cho Thúy Yên. Gần như mọi chiêu tấn công đều không dùng được trên ngựa, chỉ trừ Phong Hoa Tuyết Nguyệt. Vì vậy ngựa chủ yếu dùng để rút lui. Theo 52pk 2004, Thúy Yên xuống ngựa vẫn chạy kịp Thiên Vương cưỡi ngựa 80.
 
+> **Bổ sung** (17173 2006 và lời kể):
+
+- **Dòng quan trọng nhất là giảm thời gian phục hồi**, sau đó mới tới giảm làm chậm và kháng. Không bị ngắt đòn thì bơm máu kịp, bị ngắt thì chết dù máu nhiều hơn. Tác giả coi đây là lý do anh ta thắng được người cấp 125–130. ([6/2006](https://news.17173.com/z/jx/content/2006-06-25/1151204651.shtml))
+- **Có nên mặc kháng lôi?** Hai ý trái nhau. Một người cấp 131 từng dồn kháng lôi rồi bỏ hẳn, vì gặp Võ Đang và Côn Lôn vẫn thua; bỏ đi thì kháng băng, hỏa, độc và phòng thủ vật lý đều gần đầy ([6/2006](https://news.17173.com/z/jx/content/2006-06-23/1151032157.shtml)). Người viết bài tháng 1/2007 giữ trên 120 kháng lôi và đánh thẳng với Võ Đang khí ([1/2007](https://news.17173.com/z/jx/content/2007-01-12/1168569964.shtml)).
+- **Đơn Đao kiểu trâu** (lời kể, [video](https://youtu.be/LYPDCmbhzsM)): đao Hỏa có giảm thời gian làm chậm, tốc độ đánh và sinh lực, điểm dồn vào Sinh khí. Sát thương dựa vào sen, đối thủ bị chậm và khựng liên tục. Dồn hết vào sát thương chỉ đáng làm khi có Phụng Nghi Đao ([video](https://youtu.be/0r5ak4n54nI)).
+
 ### F. PK
 
 **Nguyên tắc chung.** Đơn Đao đánh du kích. Mở đầu bằng Mục Dã từ xa để làm chậm, rải Vũ Đả Lê Hoa thành trận, rồi dùng Băng Tung Vô Ảnh khi đối thủ đang bị chậm. Không đứng đỡ đòn với phái cận chiến (52pk 2004). Băng Tung Vô Ảnh mạnh nhất khi đứng sát mục tiêu, vì khi đó cả 5 tia đều trúng (teen9xclub 2010; Sina 2004). Từ khi có chiêu 120: tàng hình để áp sát, hiện hình bằng một đòn dồn, rồi lên ngựa chạy chờ hồi chiêu (trang máy chủ riêng, nguồn mới, chỉ để tham khảo).[20]
@@ -183,6 +202,20 @@ Chỉ số An Bang và Định Quốc ở bản Việt Nam sau này (ví dụ c�
 
 **Cách các phái khác khắc chế Thúy Yên.** Hệ Thổ đánh theo ngũ hành khắc. Thiếu Lâm có La Hán Trận và Đại Thừa Như Lai Chú. Đồ giảm thời gian làm chậm giúp miễn nhiễm phần nào. Chiêu 120 Xuất Ứ Bất Nhiễm của Võ Đang giải trạng thái. Teen9xclub còn nói hệ Thổ "phát hiện được tàng hình",[24] nhưng điều này chưa kiểm chứng được ở bản PC.
 
+> **Bổ sung** (17173 2006–2007). Cách đánh của Đơn Đao cấp cao, chủ yếu theo [bài tháng 1/2007](https://news.17173.com/z/jx/content/2007-01-12/1168569964.shtml):
+
+- **Góc đánh:** đứng chéo 45 độ, phía trên bên trái hoặc dưới bên phải đối thủ, thì dễ trúng đủ 5 tia. Một người khác quen đứng ở hướng 4 giờ và 9 giờ. ([9/2006](https://news.17173.com/z/jx/content/2006-09-30/1159587944.shtml))
+- **Uống một bình trước khi áp sát**, vì máu ít, đợi mất máu mới uống thì muộn. Mang Ngũ Hoa.
+- **Thiên Vương:** cứ để họ đánh, lách sang bên rồi ra sau lưng mới chém. Gặp chùy càng phải ra sau lưng.
+- **Thiếu Lâm:** nên tránh, dễ chết vì phản đòn. Bắt buộc đánh thì rải Vũ Đả Lê Hoa và mang nhiều bình.
+- **Đường Môn Cửu Cung:** chạy vòng từ xa cho phi tiêu bay tản ra, rồi lao vào áp sát trước khi phi tiêu kịp quay lại.
+- **Ngũ Độc Chưởng:** đánh ngay khi thấy, để họ ếm đủ bùa thì gần như thua.
+- **Nga Mi:** Kiếm khó, phải áp thật sát. Chưởng thì người viết coi là dễ. **Khác bảng trên** (nên né Chưởng có đồ Hoàng Kim).
+- **Võ Đang:** Khí thì uống trước ba bình rồi lao vào, Kiếm thì bỏ đi. Ý về Khí **khác bảng trên**.
+- **Cái Bang:** ở xa dùng Mục Dã, vào gần thì dồn. Nhưng một người khác nhắc rằng Cái Bang chưởng cấp cao hạ được Thúy Yên trong một nhịp. ([6/2006](https://news.17173.com/z/jx/content/2006-06-25/1151204651.shtml))
+- **Đánh lén bằng Ngự Tuyết Ẩn:** ẩn thân, vào đúng góc rồi mới hiện hình, hai ba nhát là xong. Cùng người này tự chấm khi đánh đơn không ẩn: thua gần hết trước Võ Đang kiếm và Côn Lôn đao, 20% trước Ngũ Độc và Thiên Vương thương, chùy, 50% trước Đường Môn. ([9/2006](https://news.17173.com/z/jx/content/2006-09-30/1159587944.shtml))
+- **Đổi hai cây đao** (lời kể, [video](https://youtu.be/wV9JzYvXozE)): cầm đao Mộc rải Vũ Đả Lê Hoa trước, rồi đổi sang đao Kim chém Băng Tung Vô Ảnh.
+
 **Dược phẩm.** Người chơi luôn nhắc tới việc bơm máu kịp thời và mang theo nhiều thuốc. 52pk 2004 viết rằng khi đấu Thiếu Lâm mà bơm chậm thì "bị phản chết".
 
 ### G. Tống Kim, liên đấu, công thành, boss
@@ -190,6 +223,14 @@ Chỉ số An Bang và Định Quốc ở bản Việt Nam sau này (ví dụ c�
 - **Tống Kim:** 52pk 2004 khuyên không xông lên trước, mà đứng sau Thiên Vương và Thiếu Lâm, rải Vũ Đả Lê Hoa, ưu tiên đánh các phái mình khắc, và dùng Băng Tung Vô Ảnh làm chậm cả một vùng. Một người chơi nội Thúy Yên (Sina 2005) kể dùng Mục Dã "thường xếp nhất nhì số mạng giết" trong Tống Kim.[3] SGame đánh giá Song Đao "rất lợi khi đánh Tống Kim, Liên Đấu".[6]
 - **Công thành:** theo SGame, Băng Tâm Tiên Tử hợp với việc đứng sau "bắn băng giữ chân một lượng lớn đối thủ".
 - **Săn boss:** SGame cho rằng muốn săn boss thì phải cộng tối đa Vũ Đả Lê Hoa (15 khối băng rơi xuống dồn sát thương). Teen9xclub nhận xét chiêu 120 giúp Thúy Yên "cực kỳ lợi hại" khi đánh boss.[24]
+
+> **Bổ sung** (17173 2006–2007 và nguồn Việt 2007–2010):
+
+- **Kiếm điểm Tống Kim bằng quái** (cấp 143, [11/2006](https://news.17173.com/z/jx/content/2006-11-02/1162438147.shtml)): trận đoạt cờ thì giao cờ theo cây cầu ít người nhất, sau đó đánh quân lính và tướng nhỏ quanh cầu, 20 phút cuối quay lại dọn lính. Trận bảo vệ nguyên soái thì đánh ở cánh vắng. Tàng hình dùng để vào xem trại địch hoặc chuồn khi gặp Võ Đang, Côn Lôn.
+- **Đánh nhóm:** đứng giữa đội hình hơi lùi về sau, ra chiêu 90 liên tục để đồng đội kết thúc. ([1/2007](https://news.17173.com/z/jx/content/2007-01-12/1168569964.shtml))
+- **Boss Hoàng Kim** (movodanh, 12/2007): đội đánh Gia Luật Tị Li (hệ Hỏa) nên có ba Thúy Yên thả Vũ Đả Lê Hoa. Đơn Đao hơn Song Đao. Gặp Hà Nhân Ngã phải cẩn thận vì máu chỉ bằng khoảng nửa Nga Mi. Thúy Yên còn được giao đi đồ sát Cái Bang và Thiên Nhẫn của đội khác. ([movodanh](https://movodanh.forumvi.com/t58-topic))
+- **Săn boss từ cấp 3x:** một người chơi Việt kể chỉ cần đao hút nội lực và một chỗ đứng mà boss không đánh tới, đổi lại rất lâu. ([teen9xclub](https://teen9xclub.forumvi.com/t123-topic))
+- **Do thám cho bang** (lời kể, [video](https://youtu.be/KfIT4u6nyNs)): tốc chạy của Tuyết Ảnh cộng tàng hình giúp đi xem vị trí địch rồi về an toàn.
 - **Boss Sát Thủ và đơn đấu / song đấu:** không tìm được nguồn riêng cho Thúy Yên trong giai đoạn 2005–2010.
 
 ### H. Thay đổi theo thời gian (TQ và VN)
@@ -259,3 +300,5 @@ Sina Games (21/6/2006) đưa tin "22日《剑网》峨嵋翠烟120级技能登�
 27. [Võ Lâm Truyền Kỳ: Hành trình 9 năm của một huyền thoại](https://gamelandvn.com/vo-lam-truyen-ky-hanh-trinh-9-nam-cua-mot-huyen-thoai/)
 28. [老玩家提升必看《剑网1》150技能分析_游戏网络游戏-中关村在线](https://game.zol.com.cn/333/3330867.html)
 29. [剑网_金山游戏官方网站_金山逍遥Xoyo.com](https://jx.xoyo.com/show-3079-7685-1.html)
+
+**Nguồn của các đoạn Bổ sung:** teen9xclub.forumvi.com ([t123](https://teen9xclub.forumvi.com/t123-topic), đăng lại 2010) và [movodanh.forumvi.com](https://movodanh.forumvi.com/t58-topic) (12/2007), hai nơi này có nhiều đoạn chép của nhau; các bài 17173 năm 2006–2007 như link trong bài; kênh YouTube Đức Đại Điểu ([Đơn Đao](https://youtu.be/wV9JzYvXozE), [Đơn Đao kiểu trâu](https://youtu.be/LYPDCmbhzsM), [cả hai nhánh](https://youtu.be/0r5ak4n54nI), [Song Đao](https://youtu.be/mQds_WyJlPw), [Song Đao toàn tập](https://youtu.be/KfIT4u6nyNs), [nên chơi nhánh nào](https://youtu.be/eEfYg5tsG_U)), là lời kể, video quay trên bản mobile nên chỉ lấy cách chơi.

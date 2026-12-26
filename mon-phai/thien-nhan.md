@@ -87,12 +87,24 @@ Lưu ý về chiêu 90: theo 52pk 05/2004, chiêu 90 thật ra học được t�
 
 **Tẩy tủy và đổi nhánh.** Năm 2004 Kingsoft cho tất cả người chơi tẩy điểm miễn phí một lần sau đợt điều chỉnh tháng 5–6. Theo người chơi VN năm 2007, tỷ lệ Ma/Chiến/Dual khoảng 7/2,9/0,1. Hướng chuyển phổ biến là Ma sang Chiến khi lên cấp cao,[6] và tác giả tự nhận các con số này "áng chừng".
 
+> **Bổ sung** (lời kể, kênh YouTube Đức Đại Điểu, video 2024–2025 nhắc lại cách chơi bản 2005):
+
+- **Chiến Nhẫn, thứ tự cộng:** tối đa Mâu Pháp và Thiên Ma Giải Thể trước, Tàn Dương để sau. Theo tác giả, ở bản 2005 Liệt Hỏa Tình Thiên là chiêu hỗ trợ Vân Long Kích nhiều nhất, nhiều hơn Thâu Thiên Hoán Nhật. ([video](https://youtu.be/79K4DZOdNns))
+- **Hai bùa của Chiến Nhẫn:** Bi Tô Thanh Phong trước, Lệ Ma Đoạt Hồn sau. Bi Tô không cần tối đa, chỉ cần đủ để kéo áo giảm thời gian phục hồi của đối thủ tụt xuống dưới một mốc. ([video](https://youtu.be/Ffohwywcb_c))
+- **Ma Nhẫn, thứ tự cộng:** Đao Pháp, một ít Thôi Sơn Điền Hải để luyện, Thiên Ma Giải Thể tối đa, rồi Ma Diệm Thất Sát. Xong mới quay lại Thôi Sơn và cuối cùng là Đơn Chỉ Liệt Diệm. ([video](https://youtu.be/D7CKbAmOSSk))
+
 ### 4. Cơ chế riêng
 
 - **Tốc đánh Chiến Nhẫn**: hướng dẫn TQ 2007 nêu 126 tốc thì nhảy lên 7 khung hình, 158 tốc thì 6 khung. Thiên Ma Giải Thể cấp 30 cho 102, cấp 36 cho 117, cấp 37 cho 120. Muốn đạt 158 cần Thiên Ma 37 cộng vũ khí 38 tốc trở lên. Ma Nhẫn "chưa có khái niệm nhảy tốc".
 - **Chí tử**: Ma Diệm Thất Sát có tỷ lệ "tấn công chí tử" 12→50 (theo dữ liệu trò chơi). Người chơi VN đánh giá đây là chiêu duy nhất phối hợp nội ngoại tốt nhờ cơ chế này,[12] và nó không hụt như Thiên Ngoại Lưu Tinh.[24] Tuy nhiên, bài "回顾剑侠经验谈" trên 17173 (08/07/2006) than rằng致命一击 của 7杀 "chỉ còn xuất hiện khi đánh quái xanh", với boss chữ vàng thì không còn tác dụng. Đây là mâu thuẫn với kinh nghiệm VN, có thể do khác phiên bản.
 - **Hút sinh lực**: Vân Long Kích hút sinh lực/nội lực tới 16, Thâu Thiên Hoán Nhật hút 8% sinh lực; bài 17173 ngày 08/07/2006 cũng ghi mức hút máu "16%" của Chiến Nhẫn, nhưng chê nhánh này có lực công "thấp nhất toàn Kiếm Hiệp". Theo VinaGame, nhờ vậy Thiên Nhẫn "kiếm tiền độc nhất vô nhị" vì không phải mua thuốc.
 - **Chiêu đặt tại chỗ**: Thôi Sơn Điền Hải dùng hỏa dược địa lôi tạo tường lửa. Đây là "mìn" duy nhất của Ma Nhẫn được xác minh.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Thời gian phục hồi là chỗ mạnh nhất của phái.** Thiên Ma Giải Thể đã có sẵn phần này, cộng thêm áo thì gần như không bị khựng, nên bơm máu kịp dù cột máu không cao. Tác giả coi đây là lý do Thiên Vương khó đánh lại Chiến Nhẫn. ([video](https://youtu.be/Ffohwywcb_c))
+- **Ma Diệm Thất Sát:** quái hay boss càng nhiều máu thì con số đầu tiên càng to. Ý này gần với kinh nghiệm Việt Nam ở trên, trái với bài 17173 năm 2006. ([video](https://youtu.be/D7CKbAmOSSk))
+- **Thiên Ngoại Lưu Tinh** trúng trọn thì nhảy 7 lần sát thương: 1 lần do quả cầu, 6 lần do lửa bùng lên. ([video](https://youtu.be/sA8kMBWiYQY))
 
 ### 5. Luyện công và tổ đội
 
@@ -111,6 +123,12 @@ Ma Nhẫn luyện nhanh nhờ Thôi Sơn Điền Hải đi kèm đồ nội hỏ
 Mặc đủ cả bộ Hoàng Kim thì toàn bộ thuộc tính được kích hoạt ("全激活"). Thiếu bộ thì kích hoạt theo quy tắc ngũ hành như đồ thường.[37] Bộ "đồ cuối" năm 2007 của TQ gồm: nhẫn 2008, thương bạch kim cấp 10 (40 tốc, +3 Thiên Ma), giày Ma Thị, nón Ma Thị (+3 Lưu Tinh, +3 Đao Pháp, giảm choáng 50), lưng Chiến Nhẫn (+3 Vân Long), ngọc bội Ma Thị, bao tay Chiến hoặc bao tay Bùa. Như vậy cao thủ TQ phối đồ chéo giữa các bộ chứ không mặc thuần một bộ.
 
 **Phương án ít tiền và đắt tiền.** Ít tiền: Ma Nhẫn với áo Thiên Nhẫn Mật Y (210 sức mạnh/110 thân pháp), đồ xanh có sinh lực và kháng, vũ khí có nội hỏa.[6] Đắt tiền: Chiến Nhẫn với thương tốc 38–40, lưng +Vân Long, thêm đồ kháng băng và chống choáng. An Bang, Định Quốc, ngựa và kháng mục tiêu cho riêng Thiên Nhẫn VN: không tìm được nguồn đáng tin.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Áo Như Tình cho Ma Nhẫn nữ:** áo này cộng 1 cấp kỹ năng nhưng không có dòng phục hồi. Phái khác mặc rất dễ chết, còn Thiên Nhẫn đã có Thiên Ma Giải Thể bù lại nên mặc được. ([video](https://youtu.be/D7CKbAmOSSk))
+- **Áo Định Quốc cho Chiến Nhẫn:** ngày xưa đánh đơn ăn tiền, người chơi hay đổi sang áo này để lấy dòng phục hồi khi gặp Võ Đang Kiếm hoặc Đường Môn, dù áo thiếu kháng. ([video](https://youtu.be/Ffohwywcb_c))
+- **Thương không cần dòng hút:** Vân Long Kích đã tự hút, nên chọn thương có tốc độ đánh và băng sát. (cùng video)
 
 ### 7. PK thực dụng
 
@@ -140,11 +158,28 @@ Mặc đủ cả bộ Hoàng Kim thì toàn bộ thuộc tính được kích ho
 
 **Cách người khác khắc chế Thiên Nhẫn.** Phái Thủy dồn sát thương. Ngũ Độc thả diều để Ma Nhẫn khó dứt điểm. Mặc đồ tăng né tránh để Vân Long Kích hụt (VLK cần chính xác cao). Lưu ý không giết Thiên Nhẫn khi đang đứng giữa vòng vây của đồng đội họ, vì khi chết Thiên Nhẫn chắc chắn làm mình hoảng loạn 4 giây.[4]
 
+> **Bổ sung** (nguồn Việt: teen9xclub đăng lại 2010, và lời kể):
+
+- **Câu truyền miệng thời đó:** "Nhất Vân Long, nhì Nhân Kiếm", ý nói đánh đơn thì Chiến Nhẫn đứng đầu, Võ Đang Kiếm thứ hai. (lời kể, [video](https://youtu.be/Ffohwywcb_c))
+- **Thiên Vương nhìn Thiên Nhẫn:** một người chơi Thiên Vương gọi Thiên Nhẫn là ác mộng của phái mình, ít ai đấu đơn nổi Chiến Nhẫn đã luyện xong Vân Long Kích. Người này thấy Ma Nhẫn ít nguy hiểm hơn, trừ lúc thả mìn vào chỗ đông ở Tống Kim. ([teen9xclub](https://teen9xclub.forumvi.com/t123-topic))
+- **Điểm yếu của Vân Long Kích:** ra đòn nhanh nhưng mỗi lần chỉ có một nhát, nên tổng sát thương không cao. ([teen9xclub](https://teen9xclub.forumvi.com/t127-topic))
+- **Giữ chân rồi mới đâm:** bị đuổi thì quay lại đánh một nhát băng sát cho đối thủ chậm lại, ếm bùa, rồi mới lao vào. Áp sát rồi có thể quét Liệt Hỏa Tình Thiên bằng thương băng sát để làm chậm. (lời kể, [video 1](https://youtu.be/Ffohwywcb_c), [video 2](https://youtu.be/79K4DZOdNns))
+- **Ma Nhẫn dồn sát thương:** rải Thôi Sơn Điền Hải cho đối thủ giẫm phải và khựng lại, rồi thả Thiên Ngoại Lưu Tinh liên tiếp. (lời kể, video về bản mobile nhưng tác giả nói bản 2005 cũng đánh vậy, [video](https://youtu.be/kR-JfDkh5VA))
+
 ### 8. Tống Kim, liên đấu, công thành, boss
 
 - **Tống Kim / công thành**: Ma Diệm Thất Sát đánh cổng thành, trụ và nguyên soái. Ma Nhẫn có vai trò "tối quan trọng" (VN 2007).[6] Bài TQ 2007 coi Chiến Nhẫn là lực lượng chở cờ và đánh quy mô nhỏ: hai Chiến Nhẫn lao lên trước, thả bùa xong dù bị hạ thì vẫn hoảng loạn được địch nhờ hiệu ứng khi chết. Một bài VN 2007 lại khuyên Chiến Nhẫn đừng vào Tống Kim/công thành.[6] Hai nguồn mâu thuẫn ở điểm này.
 - **Liên đấu/武林**: đánh đơn sợ Ngũ Độc và Thúy Yên. Đánh đôi (gần với song đấu) phải chạy liên tục, tránh bị phái Thủy hạ gọn. Đánh ba người thì tập trung hạ Thiên Vương, Thiếu Lâm, Đường Môn trước. Thể thức Liên đấu riêng của VN: không tìm được tài liệu về Thiên Nhẫn.
 - **Boss**: Ma Nhẫn chặn vị trí (卡位) boss rồi Ma Diệm Thất Sát dồn máu, gần cạn mới dùng Nghiệp Hỏa. Đừng dùng hoảng loạn khi boss đã bị chặn vị trí vì sẽ phá thế chặn. Boss Sát Thủ: không tìm được nguồn riêng về Thiên Nhẫn.
+
+> **Bổ sung** (nguồn Việt: movodanh 12/2007 và teen9xclub, hai nơi có nhiều đoạn chép của nhau; và lời kể):
+
+- **Chiêu săn boss:** bài này gọi Thiên Ngoại Lưu Tinh là vua săn boss, khác với cách ở trên là dồn bằng Ma Diệm Thất Sát. Vân Long Kích không săn boss được. ([movodanh](https://movodanh.forumvi.com/t58-topic))
+- **Hợp với:** Diệu Như, Bạch Doanh Doanh. Đội săn Hà Linh Phiêu nên có một Ma Nhẫn.
+- **Cẩn thận với:** Cổ Bách, bị áp sát là chết nhanh. Gặp Huyền Giác thì ếm bùa giảm phản đòn trước.
+- **Coi chừng bị đồ sát:** khi tranh boss, Thiên Nhẫn và Cái Bang hay bị Nga My và Thúy Yên bên kia chọn làm mục tiêu.
+- **Tống Kim và chiêu 120:** Thiếu Lâm máu cao có phản đòn, nên Ma Nhẫn chỉ thả vài đám lửa rồi chạy. Bài này viết theo thông tin dự kiến trước khi chiêu 120 ra. ([teen9xclub](https://teen9xclub.forumvi.com/t115-topic))
+- **Biệt danh:** khi có Ma Âm Phệ Phách ở bản Tình Nghĩa Giang Hồ, Thiên Nhẫn bị gọi là "lưỡng bại câu thương", vì chết rồi vẫn làm đối thủ hoảng loạn. (lời kể, [video](https://youtu.be/D7CKbAmOSSk))
 
 ### 9. Diễn biến cân bằng và so sánh VN–TQ
 
@@ -221,3 +256,5 @@ Hai phái cùng hệ Hỏa. Cái Bang được đánh giá đều tay hơn và s
 37. [剑侠情缘online-17173.com网络游戏](https://news.17173.com/z/jx/news/news19.htm)
 38. [剑侠情缘online-17173.com网络游戏](http://jx.17173.com/jingyan/tianren.shtml)
 39. [Kĩ năng 120 thập đại môn phái](http://hainam.nguyen.free.fr/vltk/skill120/)
+
+**Nguồn của các đoạn Bổ sung:** teen9xclub.forumvi.com (đăng lại 2010: [t115](https://teen9xclub.forumvi.com/t115-topic), [t123](https://teen9xclub.forumvi.com/t123-topic), [t127](https://teen9xclub.forumvi.com/t127-topic)) và [movodanh.forumvi.com](https://movodanh.forumvi.com/t58-topic) (2007), hai nơi này có nhiều đoạn chép của nhau; kênh YouTube Đức Đại Điểu: [Chiến Nhẫn](https://youtu.be/Ffohwywcb_c), [Ma Nhẫn](https://youtu.be/D7CKbAmOSSk), [Vân Long Kích](https://youtu.be/79K4DZOdNns), [Thiên Nhẫn Đao](https://youtu.be/kR-JfDkh5VA), [chọn phái](https://youtu.be/sA8kMBWiYQY).

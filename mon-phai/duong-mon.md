@@ -93,6 +93,13 @@ Bản ngắn: trong VLTK1, Đường Môn là phái tầm xa hệ Mộc. Phái c
 | Phi Tiêu | 20 Tán Hoa, 21 Tâm Nhãn, 19 Ám Khí, 20 Phích Lịch[4] | Cửu Cung Phi Tinh. Ở cấp 1, sát thương trên giấy khoảng gấp đôi Tán Hoa cấp 20 nhưng xuất chiêu chậm (Sina 23/07/2004) | Mê Ảnh Tung áp sát rồi tung Cửu Cung | Trước 90 là nhánh luyện công nhanh nhất[4] |
 | Bẫy | 5 chiêu bẫy, đều là nội công, không yêu cầu vũ khí | Loạn Hoàn Kích. Nguồn 52pk 2004 có công thức kết hợp Bẫy và Tiêu: mỗi chiêu bẫy 5 điểm, chiêu 90 1 điểm, phần còn lại cho Tiêu | — | Tâm Nhãn và vũ khí tốc độ không có tác dụng với Bẫy vì Bẫy là nội công (Sina 23/07/2004) |
 
+> **Bổ sung** (nguồn Việt: blog volamtruyenkyfree 10/2009, sưu tầm từ diễn đàn). Lộ trình luyện bằng bẫy rồi mới sang ám khí:
+
+- **Cấp 10–60:** mỗi mốc 10 cấp nâng một bẫy theo thứ tự hỏa, độc, Xuyên Tâm Thích, băng, lôi. Mỗi bẫy chỉ 4–5 điểm, phần dư cho Ám Khí.
+- **Cấp 65:** tẩy lại. Phích Lịch Đơn 11, đầy Tâm Nhãn, Ám Khí và Tán Hoa Tiêu, bẫy băng và lôi mỗi thứ 1 điểm. Tán Hoa Tiêu dùng để luyện, Tiểu Lý Phi Đao chỉ dùng khi PK.
+- **Tiềm năng:** Sức mạnh 165, đủ mặc áo cấp 10 của phái, cao hơn mức 130 của Sina 2003. Thân pháp 165 rồi lên khoảng 190 để cầm phi tiêu cấp 10, còn lại dồn Sinh khí.
+- Như vậy người chơi Việt ở đây cộng Sinh khí nhiều hơn hẳn lời khuyên "dồn Thân pháp".
+
 **Tẩy tủy và đổi nhánh:** Sina (23/07/2004) ghi lại thời Kingsoft mở tẩy tủy miễn phí sau bản sửa. Một người chơi Bẫy (Sina 22/11/2004) lên cấp 81 trong khoảng 20 ngày rồi mới tẩy tủy, vừa đủ để có Loạn Hoàn cấp 10.[15] Chưa tìm được chính sách tẩy tủy cụ thể của VinaGame.
 
 ### 4. Cơ chế riêng
@@ -114,6 +121,12 @@ Bản ngắn: trong VLTK1, Đường Môn là phái tầm xa hệ Mộc. Phái c
 
 **Độ chính xác:** Theo 17173 năm 2003, max Ám Khí được +72% chính xác.[12] Sina 2004 nói bản sửa đã bỏ góc chết của Truy Tâm, biến nó thành chiêu chính xác cao.
 
+> **Bổ sung** (nguồn Việt: teen9xclub, đăng lại 07/2010). Một bài về vũ khí tím cho Bạo Vũ Lê Hoa:
+
+- Tầng 1 là sát thương vật lý, tầng 2 là độc. Độc không phụ thuộc Thân pháp hay cấp chiêu.
+- Nhiều Thân pháp thì chọn nỏ có sát thương vật lý. Ít Thân pháp, nhiều máu thì có thể thử nỏ hệ Mộc có độc.
+- Qua mốc 125% tốc độ, hai lượt bắn gần như chồng lên nhau, chiêu mạnh lên rõ. Đây là lý do nỏ tím có tốc độ được săn.
+
 **Bẫy:**
 
 - Nguồn cùng thời không ghi số bẫy tối đa hay thời gian tồn tại; số "6 bẫy" trên mạng là của bản mobile 剑侠情缘手游, không áp dụng ở đây.
@@ -131,6 +144,20 @@ Bản ngắn: trong VLTK1, Đường Môn là phái tầm xa hệ Mộc. Phái c
 | 1–60 | Bẫy (diện rộng, tiết kiệm) hoặc Đoạt Hồn/Tán Hoa[1] | 3x–5x: Bạch Vân Động, Điểm Thương[1] | Blog hiện đại |
 | 60–90 | Tán Hoa Tiêu với vũ khí hút nội lực. Theo Sina 2003, Phi Tiêu là nhánh luyện nhanh nhất trước 90 | 70–80: Lâm Du Quan, Trúc Tơ Động tầng 2. 80–90: Vũ Lăng Động, Trường Bạch, Sa Mạc[19] | sgame.vn (blog hiện đại) |
 | 90–99 | Cửu Cung, Bạo Vũ, hoặc Bẫy | Sa Mạc Sơn Động tầng 1–3, Trường Bạch Nam/Bắc, Tuyết Báo Động tầng 8[19] | sgame.vn |
+
+> **Bổ sung** (nguồn Việt: blog volamtruyenkyfree 10/2009). Danh sách bãi cũ hơn, phần từ cấp 70 gần như trùng bảng trên:
+
+| Cấp | Bãi |
+|---|---|
+| 10–20 | Võ Đang, Hoa Sơn, quanh Tương Dương và Thành Đô |
+| 20–30 | Kiếm Các Tây Bắc, Tần Lăng |
+| 30–40 | Bạch Vân Động |
+| 40–50 | Điểm Thương Động tầng 1 và 3 |
+| 50–60 | Hưởng Thủy Động, Địa Đạo Ác Bá Gia, Thiên Tầm Tháp |
+| 60–70 | Tần Lăng tầng 2, Sơn Bảo Động, Trúc Tơ Động tầng 1 |
+| 70–80 | Lâm Du Quan, Trúc Tơ Động tầng 2, Trường Giang Nguyên Đầu |
+| 80–90 | Vũ Lăng Động, Trường Bạch Sơn, Sa Mạc |
+| 90–99 | Sa Mạc Sơn Động 1–3, Trường Bạch Nam/Bắc, Tuyết Báo Động tầng 8 |
 
 Các bãi trên lấy từ blog hiện đại, chưa đối chiếu được với tài liệu 2005–2010. Có một bài của 52pk năm 2007 nhận xét rằng khi luyện công cùng Thiên Vương thì chỉ dân Phi Tiêu còn giành được quái.[20]
 
@@ -169,6 +196,13 @@ Ví dụ thực tế: máy chủ 20-1 năm 2005 có một cây Đơn Chỉ Phi �
 
 **Ngũ hành và thuộc tính ẩn:** Nguyên tắc chung của VLTK1 là đặt các món theo thứ tự tương sinh để kích hoạt dòng ẩn. Chưa tìm được sơ đồ kích hoạt riêng cho Đường Môn từ nguồn 2005–2010.
 
+> **Bổ sung** (lời kể, kênh YouTube Đức Đại Điểu). Cách kích dòng ẩn cho Đường Môn, chỗ bài gốc còn trống:
+
+- **Vũ khí hệ Kim**, kích bằng áo và dây chuyền hệ Thổ.
+- **Các ô còn lại mặc đồ hệ Hỏa.** Nhân vật hệ Mộc tự kích được dòng ẩn đầu của đồ Hỏa. Mũ, bao tay, đai, giày lấy phòng thủ vật lý, hai nhẫn và ngọc bội lấy giảm làm chậm.
+- Vì cần nhiều đồ Hỏa đẹp, đây là phái tốn tiền. ([video](https://youtu.be/-MZHAKZMcFM), bản mobile)
+- **Nỏ Thiên Quang** thời PC thuộc nhóm vũ khí Hoàng Kim đắt nhất, ngang chùy Hám Thiên. ([video](https://youtu.be/jTm4rzZu7XE), [video](https://youtu.be/bp8hn-gsYX4))
+
 **Phương án theo ngân sách:**
 
 - **Ít tiền:** theo người chơi Bẫy năm 2004, mặc đồ xanh/tím nhiều máu, giảm băng 50, giảm độc 50, giảm choáng 30, cầm vũ khí nội thường hoặc nội độc. Theo người chơi Phi Đao, nếu không đủ tiền mua đồ kháng vật lý cao thì "mặc toàn đồ nhiều máu, đánh bằng thuốc 99".
@@ -195,6 +229,20 @@ Ví dụ thực tế: máy chủ 20-1 năm 2005 có một cây Đơn Chỉ Phi �
 
 - Trước khi đối thủ áp sát, uống sẵn vài bình thuốc.[13]
 - Ăn thuốc Tống Kim tăng tốc thì khống chế được đối thủ, khiến họ không ra được quá 2 đòn liên tiếp (52pk, 2007).[20]
+
+> **Bổ sung** (nguồn Việt: teen9xclub, đăng lại 07/2010):
+
+- **Bạo Vũ:** tầng 1 giữ chân tốt, tầng 2 mạnh khi hỗn chiến, nhưng chí mạng thấp. Nên có thêm bẫy để thủ khi bị áp sát.
+- **Cửu Cung:** chuyên đánh đơn, đứng càng sát càng đau nên cũng dễ chết.
+- **Nhiếp Hồn:** chí mạng cao nhất trong ba chiêu 90 của ám khí, được xếp đáng sợ nhất.
+- **Loạn Hoàn Kích:** đặt sát người địch, hoặc rải ngang đầu cầu, xen kẽ như bàn cờ khi đánh đông.
+- **Khác bài gốc:** theo bài này, Thiếu Lâm có La Hán Trận cứ bước thẳng vào bẫy. Người chơi Bẫy trên Sina thì nói ngược lại.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Bạo Vũ gặp Thiếu Lâm:** đừng đứng đổi đòn. Cưỡi ngựa đi vòng, thỉnh thoảng bắn một hai lượt cho đối thủ cạn thuốc rồi mới dồn. Tác giả nói cao thủ liên đấu thời PC hay đánh vậy. ([video](https://youtu.be/7BQp9lDoaoY))
+- **Đi nỏ độc gặp Thiếu Lâm:** độc không bị La Hán Trận phản, cho tới khi đối thủ có chiêu 120 phản độc. ([video](https://youtu.be/-MZHAKZMcFM), bản mobile)
+- **Bắn khoảng ba lượt rồi đổi chỗ**, đừng tham đứng lâu. (cùng video)
 
 **Bảng đối đầu:** ghép từ nhiều nguồn. Các nguồn có thể mâu thuẫn nhau vì khác phiên bản và khác đồ.
 
@@ -225,6 +273,19 @@ Ví dụ thực tế: máy chủ 20-1 năm 2005 có một cây Đơn Chỉ Phi �
    - Theo 52pk năm 2007, Phi Tiêu thường đứng hạng 1.[20] Mê Ảnh Tung còn dùng được khi đang vác cờ.
 - **Công thành và chiến bang:** Bẫy đóng vai "công binh", và là mục tiêu bị địch giết đầu tiên (Sina 2004).[29]
 - **Boss và Boss Sát Thủ:** Không tìm được nguồn cùng thời mô tả riêng vai trò Đường Môn khi đánh boss. Chỉ có nhận xét chung là Thúy Yên mạnh hơn khi đánh boss.
+
+> **Bổ sung** (nguồn Việt: movodanh 12/2007). Về **boss Hoàng Kim**, chỗ bài gốc chưa có nguồn:
+
+- Đường Môn săn boss không hơn Ngũ Độc bao nhiêu, mà bài xếp Ngũ Độc vào nhóm săn kém.
+- **Loạn Hoàn Kích** hợp với boss đứng ở điểm cố định như Gia Luật Tị Li và Hà Linh Phiêu. Đội hình mẫu cho Hà Linh Phiêu có một suất Đường Môn, còn với Gia Luật Tị Li thì chọn Đường Môn hoặc Côn Lôn.
+- **Cửu Cung Phi Tinh** được khen gây sát thương cao nhất lên Tuyền Cơ Tử.
+- Đường Môn hay phục sẵn gần chỗ boss sắp ra để hạ bớt người săn.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu, video về bản mobile). Phân vai trong Tống Kim khác với nhận xét của 52pk 2007:
+
+- **Nhiếp Hồn** hợp hỗn chiến vì phi đao bay xuyên nhiều người.
+- **Bạo Vũ** hợp đi cánh, bắt người lẻ, chặn gần điểm hồi sinh. Đấu trong cùng phái thì Bạo Vũ trội hơn.
+- **Cửu Cung** bị chê yếu nhất, vì máu ít mà phải áp sát. Bài 52pk lại xếp Phi Tiêu hạng 1. ([video](https://youtu.be/FwEQxJmh92A))
 
 ### 9. Thay đổi theo thời gian (TQ trước, VN đi sau)
 
@@ -300,3 +361,5 @@ Người chơi tự giới thiệu trên báo game TQ:
 32. [Võ Lâm Truyền Kỳ 1 là gì ? Hành trình của tựa game kiếm hiệp huyền thoại - KisuGame](https://kisugame.com/vo-lam-truyen-ky-1-la-gi.html)
 33. [Võ Lâm Truyền Kỳ - Tình Nghĩa Giang Hồ - ZNEWS.VN](https://znews.vn/vo-lam-truyen-ky-tinh-nghia-giang-ho-post353.html)
 34. [21/12: Chính thức luyện kỹ năng cấp 150 - Võ Lâm Truyền Kỳ](https://volam.vnggames.com/tin-tuc/tin-tinh-nang/21-12-chinh-thuc-luyen-ky-nang-cap-150.html)
+
+**Nguồn của các đoạn Bổ sung:** [blog volamtruyenkyfree 30/10/2009](https://volamtruyenkyfree.blogspot.com/2009/10/cach-tang-ky-nang-tiem-nang-noi-luyen.html); teen9xclub, đăng lại 06/07/2010 ([đồ tím với Bạo Vũ Lê Hoa](https://teen9xclub.forumvi.com/t124-topic), [kỹ năng PK các phái](https://teen9xclub.forumvi.com/t127-topic)); [movodanh 09/12/2007](https://movodanh.forumvi.com/t58-topic). Các diễn đàn và blog này chép bài của nhau, không phải nguồn độc lập. Lời kể: kênh YouTube Đức Đại Điểu ([toàn tập](https://youtu.be/jTm4rzZu7XE), [sơ cấp](https://youtu.be/-MZHAKZMcFM), [chọn nhánh](https://youtu.be/FwEQxJmh92A), [liên đấu](https://youtu.be/7BQp9lDoaoY), [Thiên Vương Chùy](https://youtu.be/bp8hn-gsYX4)).

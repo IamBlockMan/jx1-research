@@ -125,6 +125,11 @@ Ghi chú về bảng vòng sáng:
 - **Thân pháp:** một số người chơi Việt cho rằng khoảng 80 Thân pháp giúp tia Kim Đỉnh Phật Quang trúng người chơi chính xác hơn. Họ nói chỉ số này không ảnh hưởng khi đánh quái. Đây là kết quả tự thử, chưa có nguồn chính thức xác nhận.
 - **"Nga Mi bất tử"** (do một người chơi Việt đề xuất): max Lưu Thủy và Phật Tâm, dồn toàn bộ Sinh khí, máu khoảng 8.000–10.000. Đổi lại sát thương Phong Sương giảm vì bị chia điểm.
 
+> **Bổ sung** (17173, 4/2008 và lời kể, kênh YouTube Đức Đại Điểu):
+
+- **Một Nga Mi Chưởng cấp 120 thật** ([17173](https://news.17173.com/z/jx/content/2008-04-30/1209519868.shtml)): tới cấp 112 đầy Chưởng pháp, Tứ Tượng, Phật Quang, Trấn phái và Phật Tâm, sau đó Phiêu Tuyết, cuối cùng Lưu Thủy. Tiềm năng dồn hết Sinh khí, máu khoảng 11.500. Người này coi Tứ Tượng là bắt buộc vì giữ chân được đối thủ.
+- **Lối "Nga Mi trâu" thời đầu** (lời kể, [video](https://youtu.be/CImlxx2e-dc)): toàn bộ Sinh khí, không cộng Nội công, gần như cả người mặc đồ Hỏa lấy dòng giảm thời gian làm chậm, cả vũ khí cũng vậy. Đánh không đau, nhưng Phong Sương làm đối thủ chậm và khựng liên tục cho tới khi hết thuốc.
+
 **Buff Nga Mi (全辅/辅助峨/医峨)**
 
 - **Bản VN 2010:** Mộng Điệp 20, Phật Tâm 20, Trấn môn 30, Từ Hàng 1 (có thể thêm), phần còn lại chọn giữa Lưu Thủy và Thanh Âm. Tiềm năng: 260 Sức mạnh, Thân pháp không cộng hoặc khoảng 100, còn lại Sinh khí.
@@ -145,6 +150,8 @@ Ghi chú về bảng vòng sáng:
 - **Sát thương thật bị kháng băng cắt mạnh:** theo bài Sina 2005, đối thủ có 50% kháng băng chỉ nhận một nửa sát thương. Với 75% kháng băng, sát thương chỉ còn một phần tư. Hệ quả: 300 điểm băng nội công từ đồ có giá trị ngang khoảng 40 điểm kỹ năng hỗ trợ.
 - **Tốc xuất chiêu:** Phật Pháp 30 cho 65% tốc xuất chiêu. Ngọc bội HK của Chưởng có ẩn 20–40% tốc đánh nội công. Kiếm HK có ẩn 20–40 tốc đánh ngoại công. Chưa tìm được bảng mốc "khung hình" (frame) tin cậy cho riêng Nga Mi.
 - **Chí mạng (会心):** gần như không có trong bộ kỹ năng gốc giai đoạn 2005–2010. Phần chí mạng chủ yếu đến từ đồ, ví dụ đai Vô Gian có ẩn +3–5% sát thương chí mạng.
+
+> **Bổ sung** (nguồn Việt: bài về kỹ năng PK, teen9xclub đăng lại 2010), **khác với ý trên**: bài này cho rằng Tam Nga có băng sát và sát thương vật lý thấp nhưng tỉ lệ chí mạng rất cao, nhờ đó mới đủ đau. Phong Sương thì được xếp vào loại có băng sát cao nhất game. ([teen9xclub](https://teen9xclub.forumvi.com/t127-topic))
 
 ### 5. Luyện công
 
@@ -222,6 +229,13 @@ Ghi chú về trang Hoàng Kim:
 
 Mức kháng nên nhắm: lôi kháng cao để đỡ Võ Đang và Côn Lôn, độc phòng để đánh Ngũ Độc, phòng thủ vật lý để đánh Thiên Vương, Thiếu Lâm và Đường Môn.
 
+> **Bổ sung** (đồ đi liên đấu của người chơi TQ, 17173 2005–2007):
+
+- **Chưởng đánh giải nhiều phái** (cấp 155, [4/2006](https://news.17173.com/z/jx/content/2006-04-25/1145935574.shtml)): lấy đủ 80 giảm thời gian làm chậm, bao tay chọn phòng thủ vật lý thay vì kháng lôi. Lý do là không phải trận nào cũng gặp Võ Đang. Người này chấp nhận bỏ dòng ẩn băng nội công của ngọc bội để giữ phòng thủ.
+- **Chưởng đánh giải đồng môn** ([12/2005](https://news.17173.com/z/jx/content/2005-12-19/n401_317986.html)): kháng băng 75, phòng thủ vật lý 70–75, giảm làm chậm 80. Thêm dòng chuyển sát thương thành nội lực để đỡ tốn bình.
+- **Kiếm gặp Ngũ Độc** (cấp 150 trở lên, [8/2007](https://news.17173.com/z/jx/content/2007-08-03/1186109858.shtml)): đổi hẳn sang bộ kháng độc và giảm thời gian trúng độc, cộng thêm Thanh Âm. Bộ này rẻ, mất sát thương nhưng chịu được lâu.
+- **Đánh Võ Đang** (lời kể, [video](https://youtu.be/CImlxx2e-dc)): nhiều người có riêng một bộ toàn đồ Mộc với kháng lôi ở dòng ẩn đầu. Nhân vật hệ Thủy tự kích được dòng ẩn này nên không cần ghép ngũ hành.
+
 ### 7. PK
 
 **Đánh đơn:**
@@ -255,6 +269,24 @@ Mức kháng nên nhắm: lôi kháng cao để đỡ Võ Đang và Côn Lôn, �
 - Hai cột trước và sau 90 trái nhau hẳn ở cặp Võ Đang và Côn Lôn. Hợp lý nhất là coi đây là tác động của bản cập nhật 90 (tháng 7/2004) và của trang bị kháng lôi, chứ không phải một nguồn đúng, nguồn sai.
 - Đến năm 2007, một tác giả Võ Đang trên 17173 lại viết rằng khí Võ Đang "đánh đơn còn không thắng nổi Nga Mi Chưởng".[40] Tương quan giữa hai phái rõ ràng thay đổi theo đồ và phiên bản.
 
+> **Bổ sung** (17173, 2006). Hai người chơi Nga Mi cấp cao tự chấm, đều là cảm nhận cá nhân:
+
+| Đối thủ | Chưởng đi liên đấu ([4/2006](https://news.17173.com/z/jx/content/2006-04-25/1145935574.shtml)) | Kiếm cấp 161 ([12/2006](https://news.17173.com/z/jx/content/2006-12-17/1166346931.shtml)) | Cách đánh |
+|---|---|---|---|
+| Thiên Vương | 70%, trừ nhánh đao | Thắng đao, thua thương và chùy | Đánh trước khi họ kịp bật chiêu hỗ trợ, rồi vừa chạy vừa đánh bằng Lưu Thủy |
+| Thiếu Lâm | 90% | 80%, khó hơn khi đối thủ trên cấp 165 | Đừng đứng đổi đòn. Chạy cho họ cạn nội lực, 1–2 phút cuối mới dồn |
+| Đường Môn | Khoảng 40–50% | Thắng | Gặp Bạo Vũ thì lên ngựa chạy, đợi họ đổi sang chiêu 60 mới xuống đánh |
+| Ngũ Độc | 90% | Thua | Phải hạ trong vài giây đầu, trước khi dính bùa |
+| Thúy Yên | 90% | Thắng | Giữ khoảng cách |
+| Võ Đang kiếm | 20% | Thua | Chạy ngựa cho họ hết thể lực, đánh lúc họ dừng lại nghỉ |
+| Côn Lôn | 40% | Thua đao, thắng khí | Họ ít máu, trúng một đòn cũng nặng |
+| Cái Bang, Thiên Nhẫn | 100% | Thắng | – |
+
+- Tỉ lệ thắng Thiếu Lâm và Ngũ Độc ở đây cao hơn hẳn bảng năm 2004, vì trận có giới hạn giờ và thuốc nên chạy câu giờ mới có tác dụng.
+- **Kiếm bắt người bỏ chạy:** đặt Phong Sương sẵn trên phím, làm chậm rồi mới áp sát chém. (12/2006)
+- **Góc chém của Tam Nga:** bài Việt đăng lại năm 2010 khuyên đứng ở bốn hướng chéo so với đối thủ. ([teen9xclub](https://teen9xclub.forumvi.com/t127-topic))
+- **Đánh liền hai chiêu** (lời kể, bản PC, [video](https://youtu.be/tE3kp2AfzQk)): ở xa dùng Phong Sương giữ người, vào sát thì ghép Bất Diệt với Tam Nga trong cùng một nhịp.
+
 **Cách người khác khắc chế Nga Mi:**
 
 - Đẩy kháng băng lên 75%, giảm thời gian làm chậm và giảm thời gian thụ thương (Sina 2005; kinh nghiệm người chơi Việt).
@@ -263,6 +295,8 @@ Mức kháng nên nhắm: lôi kháng cao để đỡ Võ Đang và Côn Lôn, �
 - Thiên Vương có 20 Đoạn Hồn để áp sát.
 - Ép Nga Mi cạn nội lực.
 
+> **Bổ sung** (nguồn Việt, một người chơi Thiên Vương, teen9xclub đăng lại 2010): Nga Mi chưa đáng ngại trước cấp 80, từ khi có chiêu 90 thì cả hai nhánh đều đáng sợ. Gặp Kiếm nên cầm chùy. Gặp Chưởng thì cứ áp sát, vì Chưởng chỉ nguy hiểm ở xa. ([teen9xclub](https://teen9xclub.forumvi.com/t123-topic))
+
 ### 8. Vai trò trong hoạt động
 
 - **Tống Kim:** Kiếm và Chưởng dùng băng để giữ người cầm cờ. Một người chơi Cái Bang trên 17173 (07/2007) kể rằng dù đã có 17.000 máu nhờ Phật Tâm của đồng đội, người này vẫn "dính kiếm khí Nga Mi là nằm".[41] Người viết bài cũng kể chuyện Nga Mi phối hợp với Đường Môn phi đao để "định" Thiên Vương cầm cờ.[41] Ở VN, bài ZNews "Võ Lâm Truyền Kỳ - thanh xuân một thời của game thủ Việt" nhớ lại rằng nhắc đến combat trong VLTK là nói tới "bộ đôi Nga Mi - Thiếu Lâm hoành hành khắp các server", với Nga Mi là "bình máu di động" cho Thiếu Lâm.
@@ -270,6 +304,13 @@ Mức kháng nên nhắm: lôi kháng cao để đỡ Võ Đang và Côn Lôn, �
 - **Boss Sát Thủ:** chưa tìm được nguồn 2005–2010 bàn riêng về Nga Mi. Bài Thanh Niên "Võ lâm truyền kỳ - Liệu còn có ngày mai?" liệt kê Boss Sát Thủ trong các tính năng của bản Sơn Hà Xã Tắc nhưng không nêu năm. Tiền Phong ngày 25/05/2006 cho biết VinaGame phát hành bản này đầu tháng 6/2006. Suy luận: Chưởng có Phong Sương diện rộng và có thể tự hồi máu, nên làm được một mình hoặc ghép cặp; đây không phải dữ kiện có nguồn.
 - **Liên đấu và song đấu:** không tìm được bài phân tích Nga Mi trong song đấu giai đoạn 2005–2010. Một luồng thảo luận trên GVN cho thấy Liên Đấu đã chạy ở VN khoảng cuối 2006 đến đầu 2007. Bài Sina Games ngày 21/06/2006 (nội dung do Kim Sơn cung cấp) viết rằng dùng Bế Nguyệt Phất Trần có thể dễ dàng mở các vòng sáng Phật Tâm, Lưu Thủy và Phổ Độ, và vị trí của Nga Mi "trong các trận nhiều người của Võ Lâm Liên Đấu càng không thể thay thế". Suy luận: trong song đấu, ghép Nga Mi buff hoặc Chưởng với một phái sát thương cao là hợp lý.
 - **Công Thành Chiến và đánh bang:** Nga Mi đứng giữa đội hình theo hướng "tank" (bài VN 2010). Người chơi TQ năm 2004 dặn diệt bẫy Đường Môn trước.[10]
+
+> **Bổ sung** (17173 2005–2008 và nguồn Việt 2007):
+
+- **Tống Kim, nhánh Kiếm** ([8/2007](https://news.17173.com/z/jx/content/2007-08-03/1186109858.shtml)): muốn hạng cao thì chọn người mà đánh, đừng gặp ai cũng chém. Bỏ qua Ngũ Độc và Đường Môn chịu được bốn đòn, Chưởng Nga Mi cấp cao, Thiếu Lâm đang đứng trong đám đông. Địch kéo thành cụm thì lên ngựa đi đường vòng, xuống ngựa chém vài người rồi lại đi.
+- **Tống Kim, nhánh Chưởng** ([4/2008](https://news.17173.com/z/jx/content/2008-04-30/1209519868.shtml)): uống Phi Tốc Hoàn, có Lưu Thủy thì khỏi cần thuốc chạy. Đi sát một hai Võ Đang cùng phe: mình làm chậm, họ dồn sát thương. Người này kể thường vào nhóm ba người đầu ở máy chủ của mình.
+- **Liên đấu** (bài gốc thiếu nguồn): xem bảng tự chấm ở mục PK. Mẹo chung là ra đòn ngay khi hết 5 giây chuẩn bị, lúc đối thủ chưa bật xong chiêu hỗ trợ. Yếu đồ hơn thì chạy lấy hòa. ([4/2006](https://news.17173.com/z/jx/content/2006-04-25/1145935574.shtml), [12/2005](https://news.17173.com/z/jx/content/2005-12-19/n401_317986.html))
+- **Đội săn Đại Hoàng Kim** (movodanh, 12/2007): đội đánh Gia Luật Tị Li (hệ Hỏa) nên có hai Nga Mi Chưởng. Với Hà Nhân Ngã, Chưởng dùng Phong Sương được coi là nguồn sát thương chính. Bài này khuyên giao trưởng nhóm cho Nga Mi hoặc Thúy Yên. ([movodanh](https://movodanh.forumvi.com/t58-topic))
 
 ### 9. Diễn biến cân bằng qua các mốc thời gian
 
@@ -368,3 +409,5 @@ Mức kháng nên nhắm: lôi kháng cao để đỡ Võ Đang và Côn Lôn, �
 49. (Đã bỏ link: trang của máy chủ riêng hoặc kho dữ liệu không chính thức)
 50. (Đã bỏ link: trang của máy chủ riêng hoặc kho dữ liệu không chính thức)
 51. [Võ Lâm Truyền Kỳ 1 Mobile nên chơi phái nào mạnh nhất?](https://kenhtingame.com/game-online/vo-lam-truyen-ky-1-mobile-nen-choi-phai-nao-manh-nhat-/241023)
+
+**Nguồn của các đoạn Bổ sung:** teen9xclub.forumvi.com ([t123](https://teen9xclub.forumvi.com/t123-topic), [t127](https://teen9xclub.forumvi.com/t127-topic), đăng lại 2010) và [movodanh.forumvi.com](https://movodanh.forumvi.com/t58-topic) (12/2007), hai nơi này có nhiều đoạn chép của nhau; các bài 17173 năm 2005–2008 như link trong bài; kênh YouTube Đức Đại Điểu ([Nga My Chưởng](https://youtu.be/CImlxx2e-dc), [nên chơi Nga My nào](https://youtu.be/tE3kp2AfzQk)), là lời kể, video quay trên bản mobile nên chỉ lấy cách chơi.

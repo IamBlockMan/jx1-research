@@ -98,6 +98,27 @@ Theo mốc cấp:
 - **120+:** thêm Lưỡng Nghi Chân Khí. Người chơi TQ năm 2007 khuyên max 120. Tẩy tủy tự do một lần khi bản Công Thành đổi kỹ năng (phương án 2004, dự kiến cuối tháng 5 hoặc đầu tháng 6/2004).
 - **150:** chỉ có từ 2011 ở TQ, không thuộc phạm vi 2005–2010. Cộng đồng TQ năm 2012 nhận xét chiêu 150 của Đao "kém đặc sắc", còn Kiếm phối hợp 90 với 150 khi đấu đơn (Sina).[22]
 
+> **Bổ sung** (nguồn Việt: teen9xclub đăng lại 2010, cùng gốc với bài tổng hợp 2006 đã dùng ở trên). Mẫu cộng điểm khi luyện, từng mốc:
+
+| Cấp | Nhánh | Điểm kỹ năng |
+|---|---|---|
+| 10 | Đao | Đao Pháp 1, Hô Phong 1, Thanh Phong 1, để dành 6 |
+| 15 | Đao | Đao Pháp 6, Hô Phong 5, Thanh Phong 1, để dành 2 |
+| 30 | Đao | Đao Pháp 20, Hô Phong 5, Thanh Phong 1, Thiên Thanh 1, Nhất Khí 1 |
+| 50 | Đao | Như trên, Nhất Khí lên 20, Cuồng Phong 1 |
+| 60 | Đao | Như trên, Cuồng Phong 11, Sương Ngạo 1 |
+| 65 | Tẩy sang Kiếm | Cuồng Lôi 20, Kiếm Pháp 10, Thiên Thanh 10, Ngũ Lôi 6, Sương Ngạo 6, Thanh Phong 1, Ki Bán 1, dư 10 |
+| 75 | Kiếm | Như trên, Ngũ Lôi 16, Sương Ngạo 16 |
+
+Cùng bài này khuyên chọn nhân vật nữ vì mua đồ rẻ hơn, và ở cấp 9x nên có khoảng 2000 máu, 800–1100 nội lực. ([teen9xclub](https://teen9xclub.forumvi.com/t117-topic))
+
+> **Bổ sung** (lời kể, kênh YouTube Đức Đại Điểu, [video Đao](https://youtu.be/B0dYS4XEwWs)):
+
+- **Lối Đao dồn sát thương:** giữ máu ở mức vừa phải, còn lại dồn vào Sức mạnh, trông vào Lưỡng Nghi Chân Khí để sống. Lối này ngược với lời khuyên ưu tiên Sinh khí ở trên và cần tay chơi quen.
+- **Huyền Thiên Vô Cực nên lên sớm**, ngay sau Sương Ngạo. Thiếu nó thì chết trước khi Lưỡng Nghi kịp bật.
+- **Mê Tung Ảo Ảnh không cần tối đa**, chỉ cần vượt mốc giảm choáng và giảm làm chậm trên đồ của đối thủ.
+- **Ki Bán, Thanh Phong, Khí Tâm** để 1 điểm vẫn dùng được khi thiếu điểm.
+
 ### 4. Cơ chế riêng
 
 - **Bùa và cách giải:** Ki Bán Phù và Túy Tiên Tá Cốt làm chậm, nên trang bị "thời gian làm chậm giảm" (Hoàng Kim Côn Lôn có dòng 40–50%) là cách khắc trực tiếp.[23] Bắc Minh và Túy Tiên trừ sinh lực, nội lực theo thời gian. Người chơi Việt (2006) nhận xét bùa không bị phản đòn và "chẳng dùng thuốc là hết được". Khi Hàn Ngạo Tuyết chỉ làm chậm xuất chiêu **nội công**, nên vô dụng trước các phái ngoại công.
@@ -105,6 +126,12 @@ Theo mốc cấp:
 - **Chí mạng (会心):** khi max, Đao Pháp (50%), Nhất Khí (35%) và Trấn phái (15%) cộng lại được khoảng 100% chí mạng theo cách tính của người chơi TQ năm 2004.
 - **Tốc độ đánh:** Sương Ngạo tăng xuất chiêu nội công. Mốc cụ thể duy nhất có nguồn là 60 và 65 (tốc xuất chiêu nội công) rơi cùng khung hình (52pk 11/2004).[20] Vũ khí Đao PK được khuyên chọn loại "30 tốc".
 - **Lưỡng Nghi Chân Khí:** bài than phiền trên 17173 (06/2006, bản thử TQ) ghi chiêu kích hoạt khi máu dưới 25%, xác suất 60%, kéo dài 9 giây, hồi 20 giây, "lên cấp vẫn vậy".[24] Bài 52pk (08/2007) tính ở cấp 20 là 65%, hấp thụ nội lực ×100, không xét phòng thủ và hệ số PK.[9] Diễn đàn xoyo (2015, ngoài phạm vi) cho rằng lá chắn dựa trên nội lực âm ×101.[25] sgame ghi Lưỡng Nghi "bị vô hiệu với Ngũ Độc", nhưng chưa có nguồn gốc xác nhận.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Lưỡng Nghi Chân Khí được quý ở Việt Nam**, khác với phía Trung Quốc chê yếu. Người chơi gọi Côn Lôn có chiêu này là "Chiến Thần Bất Bại", vì có khoảng 5 giây gần như không chết để đánh trả. Tác giả cho rằng nhờ chiêu này Đao Côn Lôn mới đông người chơi. ([video 1](https://youtu.be/OCE_xtWXf8Q), [video 2](https://youtu.be/B0dYS4XEwWs))
+- **Lôi Động Cửu Thiên bản gốc rơi rất chậm**, khoảng 3–4 giây sau khi ra chiêu. Nơi nào sét rơi ngay lập tức là bản đã bị sửa. (video 1)
+- **Bù lại sát thương rất lớn:** đối thủ đứng yên cho sét dồn vài nhịp thì khó sống. ([video](https://youtu.be/H0UrvhlKU6Q))
 
 ### 5. Luyện công
 
@@ -117,6 +144,8 @@ Theo mốc cấp:
 | 9x | Dược Vương Động 4, Nam Lộc, Bắc Lộc, Mê Cung Sa Mạc 1–3 |
 
 Bảng bãi luyện là kinh nghiệm người chơi (bài tổng hợp 2006, sgame). Về chiêu: nhánh Kiếm luyện nhanh nhờ sét lan, nhưng khó đánh quái hệ Thổ và tốn nội lực. Đến 9x, nhánh Đao luyện sướng hơn nhờ vũ khí hút sinh lực và nội lực.[6]
+
+> **Bổ sung** (lời kể). Ngày xưa Côn Lôn và Ngũ Độc nổi tiếng phá bãi: ếm Bắc Minh Đáo Hải lên cả tổ đội đang luyện, họ hết nội lực trước khi hết máu nên không đánh được quái. ([video](https://youtu.be/OCE_xtWXf8Q))
 
 ### 6. Trang bị
 
@@ -166,6 +195,15 @@ Ghi chú về bảng Hoàng Kim:
 
 **Đánh nhóm và Tống Kim:** Đao đứng sau đội hình chính, xả Tiêu Phong vào giữa đám đông, liên tục di chuyển để tránh tầm xa đối phương. Cần để ý Đường Môn dùng chiêu 120 lao tới, và kẻ địch đánh lén từ phía sau. Khi thấy vòng sáng của Thiếu Lâm thì đừng đánh mục tiêu hệ Thủy đứng gần, kẻo "bị phản đòn chết ngay". Lúc địch lùi thì tiến theo.[13] Nhánh Kiếm đứng thủ cầu, thả sét chặn đường.
 
+> **Bổ sung** (nguồn Việt: teen9xclub đăng lại 2010, và lời kể):
+
+- **Thứ tự ra chiêu của Đao:** trên ngựa bật Thanh Phong, ếm Mê Tung rồi Ki Bán, xong mới xuống ngựa. Chém 2–3 đao, bật lại Khí Tâm Phù, chém tiếp, cứ thế lặp lại để đối thủ choáng liên tục. (lời kể, [video](https://youtu.be/B0dYS4XEwWs))
+- **Đứng xa chém đau hơn:** tác giả nói lốc xuyên qua người và mục tiêu càng xa sát thương càng lớn, nên rất mạnh khi quét tuyến sau ở Tống Kim. Bài 52pk ở trên thì nói gần hay xa đều như nhau. (cùng video)
+- **Nhờ Thiếu Lâm bật La Hán Trận:** Đao Côn Lôn được tăng lực đánh khá nhiều. ([teen9xclub](https://teen9xclub.forumvi.com/t127-topic))
+- **Thức hai của Lôi Động** không gây choáng, nhưng đã dính thì khó thoát. (cùng bài teen9xclub)
+- **Bùa đánh hao nội lực:** ếm Bắc Minh lên người ít nội lực rồi cưỡi ngựa chạy vòng, chờ họ cạn. (lời kể, video về bản mobile, [video](https://youtu.be/0PVlb8PTp8A))
+- **Bùa gặp Thiếu Lâm:** kênh này xếp Thiếu Lâm, Thiên Vương và hệ Mộc vào nhóm Bùa không đánh nổi. Với Thiếu Lâm từ cấp 120, ếm gì thì dính lại cái đó. Bảng dưới ghi Bùa tương đối dễ với Thiếu Lâm, có thể vì nói về lúc chưa có chiêu 120. (lời kể, video về bản mobile, [video 1](https://youtu.be/0PVlb8PTp8A), [video 2](https://youtu.be/pJY82IvVkJE))
+
 **Bảng đối đầu với 9 phái** (cột "cơ sở" ghi rõ đâu là nguồn, đâu là suy luận từ cơ chế):
 
 | Đối thủ | Đao | Kiếm | Bùa | Cơ sở |
@@ -190,6 +228,13 @@ Ghi chú về bảng Hoàng Kim:
 - **Song đấu, liên đấu:** chưa có nguồn 2005–2010 nói cụ thể về Côn Lôn. Theo cơ chế (suy luận, chưa kiểm chứng), một Bùa đi cùng một phái sát thương cao có lợi nhờ làm chậm và choáng.
 - **Công thành:** Kiếm thủ cầu, thả sét chặn đường. Đao xả sát thương từ tuyến sau (volam2d; 52pk).
 - **Săn boss:** sgame khuyên Kiếm max Thiên Tế Tấn Lôi để đánh boss. Bài Việt 2006 xếp Kiếm "chuyên săn boss xanh, boss vàng". Chưa tìm được nguồn riêng cho Côn Lôn đánh Boss Sát Thủ.
+
+> **Bổ sung** (nguồn Việt: movodanh 12/2007, [bài săn boss](https://movodanh.forumvi.com/t58-topic)):
+
+- **Lôi Động Cửu Thiên săn boss rất mạnh**, nhất là lúc mở đầu khi boss còn đứng yên. Bài xếp nó ngang Vũ Đả Lê Hoa của Thúy Yên và Loạn Hoàn Kích của Đường Môn. Đao thì kém hơn.
+- **Boss hợp:** Diệu Như, Hà Linh Phiêu, Yến Hiểu Trái. Đội săn Hà Linh Phiêu gợi ý 2 Côn Lôn.
+- **Boss khó:** Tuyền Cơ Tử, vì chính boss này cũng thả Lôi Động. Côn Lôn ít máu nên rất dễ nằm.
+- **Bùa có ích khi săn Huyền Giác**, boss Thiếu Lâm có phản đòn.
 
 ### 9. Thay đổi cân bằng 2004–2010, so sánh VN và TQ
 
@@ -269,3 +314,5 @@ Cả hai cùng hệ Thổ, cùng khắc Thủy và cùng sợ Mộc. Khác biệ
 35. [Võ Lâm Truyền Kỳ sẽ có một kết cục buồn ? - Thông tin công nghệ](https://www.thongtincongnghe.com/article/2215)
 36. [关于再次微调刀昆仑技能的建议 - 免费区区服子论坛 - 剑侠情缘网络版 - 金山游戏官方论坛 - 金山逍遥Xoyo.Com](https://jx.bbs.xoyo.com/forum.php?mod=viewthread&tid=34648116)
 37. [《剑网1：归来》手游官网 - 安卓版|iOS版丨桌面版 - 西山居剑侠情缘](https://jxgl.xoyo.com/#/)
+
+**Nguồn của các đoạn Bổ sung:** teen9xclub.forumvi.com (đăng lại 2010: [t117](https://teen9xclub.forumvi.com/t117-topic), [t127](https://teen9xclub.forumvi.com/t127-topic)) và [movodanh.forumvi.com](https://movodanh.forumvi.com/t58-topic) (2007), hai nơi này có nhiều đoạn chép của nhau; kênh YouTube Đức Đại Điểu: [Côn Lôn Đao](https://youtu.be/B0dYS4XEwWs), [Côn Lôn Kiếm](https://youtu.be/OCE_xtWXf8Q), [Côn Lôn sét](https://youtu.be/H0UrvhlKU6Q), [Côn Lôn sét và bùa](https://youtu.be/0PVlb8PTp8A), [Đao cấp 120](https://youtu.be/pJY82IvVkJE).

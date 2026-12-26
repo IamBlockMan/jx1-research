@@ -83,6 +83,23 @@ Nhiệm vụ cấp 90 (theo VNG): cần cấp 90, danh vọng trên 240, gặp G
 | TQ, trước 81 (Sina 2003) | Cộng Sức mạnh và Thân pháp theo yêu cầu đồ, còn lại 外功 (tức Sinh khí) | 亢龙20, 掌法20, 降龙掌20, 滑不留手 6–8 điểm (tùy giày), còn lại 见人伸手 | Theo tác giả, bảng F3 hiện khoảng 1700 công. Dùng vũ khí nội hỏa thì lên khoảng 2000 |
 | TQ, mốc 150 (bài hỏi đáp Sina iask, không rõ ngày) | Gom đủ đồ rồi dồn hết vào 外功 (Sinh khí), khoảng 5500 máu ở cấp 150 | 掌法20, 见人伸手20, 滑手18, 降龙掌20, 醉蝶30, 亢龙20, 逍遥20, dư điểm thì cộng 化险为夷 | Tham khảo cho giai đoạn cuối[15][16] |
 
+> **Bổ sung** (17173, 12/2006, một người chơi Chưởng từ năm 2004), **khác thứ tự của bài Việt ở trên**: lấy Giáng Long Chưởng trước, để Cái Bang Chưởng Pháp tới sau cấp 109. ([17173](https://news.17173.com/z/jx/content/2006-12-09/1165642530.shtml))
+
+| Mốc | Kỹ năng |
+|---|---|
+| Trước nhiệm vụ cấp 50 | Giáng Long 20, Kiến Nhân Thần Thủ 20, còn lại Chưởng Pháp |
+| 60 (đã tẩy điểm) | Giáng Long 20, Kháng Long 11, Hoạt Bất Lưu Thủ 8, Tiêu Diêu 1, Túy Điệp 1 |
+| 79 | Thêm Kháng Long 20, Tiêu Diêu 20, Túy Điệp 10 |
+| 99 | Túy Điệp 30 |
+| 109 | Hoạt Bất Lưu Thủ 18 |
+| 129 | Chưởng Pháp 20 |
+| 149 | Kiến Nhân Thần Thủ 20 |
+| 169 | Hóa Hiểm Vi Di 20 |
+
+- **Tiềm năng:** Sức mạnh dừng ở khoảng 150, còn lại Sinh khí.
+- **Lý do để Hoạt Bất Lưu Thủ lên sớm:** Chưởng sống nhờ chạy nhanh và kháng cao, thêm vài điểm sát thương không giết thêm được mấy người.
+- Kênh Đức Đại Điểu cũng khuyên lấy Giáng Long trước Chưởng Pháp, vì cộng hỏa sát nhiều hơn hẳn, và nhắc rằng thời đầu nhiều người tẩy tủy hai lần vẫn cộng sai chỗ này. (lời kể, [video](https://youtu.be/Na8pFHdFTTI))
+
 #### 4b. Bổng. Nguồn: teen9xclub 2010 (bản Việt), Sina 2003 (bản Trung)
 
 | Mốc | Tiềm năng | Kỹ năng | Luyện công / vũ khí |
@@ -95,6 +112,12 @@ Nhiệm vụ cấp 90 (theo VNG): cần cấp 90, danh vọng trên 240, gặp G
 | 80–89 | Sinh khí | Túy Điệp Cuồng Vũ | Cấp 81 dùng Kim Cô Bổng. Luyện ở Dược Vương tầng 3, Trường Bạch[17] |
 | 90 (tẩy tủy trên đảo) | Như trên | Bổng Pháp 20, BĐAC 20, TDC 20, còn lại cho Túy Điệp, sau đó cộng Diên Môn Thác Bát | Có Thiên Hạ Vô Cẩu thì kiếm bổng có tốc độ xuất chiêu, lên Cấn Viên đánh voi. Khi skill khoảng 14 thì lên đảo đánh cọc cho tới max[8] |
 | TQ, trước 81 (Sina 2003) | 260 Sức mạnh, còn lại 外功 | 棒打恶狗20, 棍法20, 沿门托钵20, 逍遥功19, 1 điểm 滑不留手 | Tác giả thừa nhận đang có tranh cãi giữa 滑不留手 và 逍遥功, và ông nghiêng về tốc đánh[18] |
+
+> **Bổ sung** (17173 2006–2007 và lời kể):
+
+- **Bổng cấp 149 dồn Sức mạnh:** Sức mạnh 605, máu chỉ khoảng 3.300. Người này khuyên khoảng 3.500 máu là đủ, phần còn lại cho Sức mạnh, vì sát thương thấp thì không giết được ai. ([9/2006](https://news.17173.com/z/jx/content/2006-09-05/1157441211.shtml))
+- **Ngược lại**, một Bổng khác tính rằng tới cấp 111 điểm kỹ năng mới đủ cho sát thương, tới 131 mới đầy tốc độ đánh, và khi đó vẫn chưa có điểm cho tốc chạy. ([6/2007](https://news.17173.com/z/jx/content/2007-06-01/1180669340.shtml))
+- **Đả Cẩu Trận bản cũ** (lời kể, [video](https://youtu.be/56QzQysmjtU)): phải bật mới có, bật lên thấy hai con chó chạy quanh chân, không phải bị động như các bản sau. Khớp với bảng Sina 2003.
 
 **Đổi nhánh:** Hai nhánh dùng chung Túy Điệp, Tiêu Diêu và Hoạt Bất Lưu Thủ. Khi đổi nhánh, phải tẩy tủy để rút điểm khỏi chuỗi chưởng hoặc chuỗi bổng, và phải luyện lại chiêu 90 bằng thuần thục. Các bài TQ năm 2004 và 2007 ghi nhận làn sóng người chơi Chưởng chuyển sang Bổng.[3][4]
 
@@ -146,6 +169,11 @@ Tên bộ đã kiểm chứng: **Đồng Cừu** (同仇) cho nhánh Chưởng v
 
 Đánh giá của cộng đồng TQ (17173, 15/12/2006): mặc đủ bộ Hoàng Kim của Chưởng có thể khiến máu **thấp hơn** so với khi không mặc, đồng thời thiếu kháng lôi và giảm choáng. Ngược lại, Bổng chỉ cần bộ An Bang, mũ có phòng thủ thường và giảm làm chậm, cộng một đôi giày tốt là “OK”, và gần như món nào cũng có nhiều máu. Một người chơi Chưởng cấp 150 trên 52pk năm 2007 mặc “龙手 +3+1, áo bạch kim +6, thắt lưng Hoàng Kim +3, vũ khí nội hỏa 196, còn lại là đồ tím full kháng kèm bộ An Bang”.[4]
 
+> **Bổ sung** (17173, 10/2006 và lời kể):
+
+- **Đồ của một Chưởng đi giải đấu:** không cần đủ Hoàng Kim. Chủ yếu là đồ tím, bao tay Kháng Long đủ tốc để nhảy mốc, và **chuyển sát thương thành nội lực khoảng 20%** thì gần như khỏi uống bình nội lực. ([17173](https://news.17173.com/z/jx/content/2006-10-15/1160879298.shtml))
+- **Ngũ hành hợp với Chưởng nhất** (lời kể, [video](https://youtu.be/uFZTnL22TDQ)): nhân vật hệ Hỏa tự kích thêm một dòng ẩn của đồ Thổ, nên giày và nhẫn Thổ có thể sáng đủ ba dòng. Bổng thì khó xếp hơn, thường phải nhờ An Bang và rất phụ thuộc Lục Ngọc Trượng.
+
 #### 6d. An Bang, Định Quốc, ngựa
 
 - Theo GameK, Định Quốc gồm 5 món (giày, mũ, đai, áo, hộ uyển). An Bang thuộc dòng trang sức: dây chuyền, nhẫn, ngọc bội.[24] Trang của VNG cho biết dây chuyền có kháng 17–18%, nhẫn và ngọc bội có kháng 28–30%.[25] Mặc đủ bộ thì kích hoạt toàn bộ dòng ẩn.[26][27] Với Cái Bang, An Bang là món giữ kháng phổ biến, đặc biệt với nhánh Bổng.
@@ -163,6 +191,13 @@ Tên bộ đã kiểm chứng: **Đồng Cừu** (同仇) cho nhánh Chưởng v
 3. Bật lại buff ngay khi hết thời gian. Uống thuốc đều tay trong lúc chạy vòng.
 4. Với Bổng, Thiên Hạ Vô Cẩu bám mục tiêu tốt hơn nên có thể ép sát hơn. Dùng băng sát trên vũ khí để làm chậm, rồi bám theo đuổi.
 
+> **Bổ sung** (17173 2006–2007 và lời kể):
+
+- **Chưởng: "chạy vòng, đánh điểm".** Đối thủ đứng giữa, mình chạy vòng ngoài, bắn một lượt rồi chạy tiếp. Máu xuống dưới khoảng 2.500 mà đang uống hai loại bình thì chạy ra trước, đừng ăn thêm một lượt rồng nữa. ([10/2006](https://news.17173.com/z/jx/content/2006-10-15/1160879298.shtml))
+- **Dồn ba lượt rồng trúng gần như cùng lúc** mới hạ được người, bắn lẻ thì đối thủ bơm lại kịp. Bổng cũng vậy. (lời kể, [video](https://youtu.be/Na8pFHdFTTI))
+- **Thấy đối thủ bắt đầu bốc khói thì uống bình trước**, đừng đợi tụt máu. Hai Cái Bang gặp nhau, ai giữ máu đều tay hơn thì thắng. (lời kể, [video](https://youtu.be/uFZTnL22TDQ))
+- **Điểm yếu của Bổng:** bóng bổng bay không nhanh, ai có giày tốt đều chạy thoát. **Khác** với nhận xét "bay nhanh" ở trên. ([9/2006](https://news.17173.com/z/jx/content/2006-09-05/1157441211.shtml))
+
 **Bảng đối đầu.** Nguồn: teen9xclub 2010, 52pk 2005–2007, 17173 2006, đều là kinh nghiệm người chơi. Ô nào ghi “thiếu nguồn” nghĩa là chưa tìm được lời khuyên cụ thể.
 
 | Đối thủ | Chưởng | Bổng | Cách đánh và đồ cần |
@@ -178,12 +213,41 @@ Tên bộ đã kiểm chứng: **Đồng Cừu** (同仇) cho nhánh Chưởng v
 | Thiên Nhẫn (Hỏa) | Cùng hệ | Vân Long Kích kèm bùa “khắc tinh của phái ngoại công” và đánh được trên ngựa, nên nhánh Bổng bất lợi | Thiếu nguồn về cách đánh cụ thể |
 | Cái Bang | — | — | Thiếu nguồn |
 
+> **Bổ sung** (17173, 2006, một [Chưởng sau khi có chiêu 120](https://news.17173.com/z/jx/content/2006-10-15/1160879298.shtml) và một [Bổng cấp 149](https://news.17173.com/z/jx/content/2006-09-05/1157441211.shtml)). Tỉ lệ do họ tự chấm, lấp mấy ô "thiếu nguồn" ở bảng trên:
+
+| Đối thủ | Chưởng | Bổng |
+|---|---|---|
+| Thiếu Lâm | Đao: phần thắng cao nếu chạy vòng cho họ cạn thuốc. Quyền: thắng khoảng 90%, cần giảm choáng 80 | Dưới cấp 160 uống 5–7 bình là đứng đánh được, trên đó dễ chết vì phản đòn. Đánh từng nhát, đừng khóa mục tiêu |
+| Thiên Vương | Ba đòn không hạ được thì chạy. Thương dễ hơn, chùy phải bắn từ thật xa, đao gần như không có cửa | 90% với thương, chùy (hai đòn rồi chạy). Dưới 50% với đao |
+| Đường Môn | Bạo Vũ, phi tiêu: đánh vòng cho cạn thuốc. Phi đao: dùng khinh công lúc họ ra chiêu | 20% trước nỏ, không theo kịp |
+| Ngũ Độc | Cần thuốc giải và thật nhiều giảm trúng độc | 20%, phải hạ trước khi dính bùa |
+| Nga My | Chưởng: không đánh. Kiếm: khó | Dưới 5% |
+| Thúy Yên | Họ ẩn thân thì lên ngựa chạy, đợi hiện hình mới bắn | 30% |
+| Võ Đang | Khí: 80% nếu đủ giảm choáng và kháng lôi. Kiếm: rất khó | Khí: 75%. Kiếm: 30% |
+| Côn Lôn | Thắng nếu chịu chạy vòng, họ ít máu | Đao: 50% |
+| Thiên Nhẫn | Ma: khá dễ, đừng đứng yên một chỗ. Chiến: khó | Ma: thắng. Chiến: 50% |
+| Cái Bang | So nhịp uống bình, đứng đổi đòn một lúc thì đổi chỗ | 70% trước Chưởng, trừ khi gặp Chưởng đồ cực tốt |
+
+- **Trước Ngũ Độc chạy vòng:** Bổng di chuyển lên xuống theo hướng bắc nam thì dễ trúng hơn chạy đuổi theo. ([6/2007](https://news.17173.com/z/jx/content/2007-06-01/1180669340.shtml))
+- **Chưởng đấu Ngũ Độc Đao:** thả rồng ngay khi thấy, lúc họ còn đang ếm bùa. Hai bùa mất thời gian bằng bốn năm lượt rồng. Ngũ Độc Chưởng khó hơn vì nhiều máu và dám đứng đổi đòn. ([6/2006](https://news.17173.com/z/jx/content/2006-06-24/1151142649.shtml))
+- **Chưởng đấu Thiếu Lâm:** một người kể thắng nhờ chạy ngựa quanh sân suốt trận, xuống bắn không quá ba lượt rồi lên chạy tiếp. ([9/2006](https://news.17173.com/z/jx/content/2006-09-09/1157769531.shtml))
+- **Nhìn từ phía Thiên Vương** (nguồn Việt): Phi Long Tại Thiên đầy cấp hạ một Thiên Vương 5.000 máu không kháng hỏa trong hai đòn. Người này sợ Bổng hơn vì băng sát kèm tốc đánh làm mình không áp sát được. ([teen9xclub](https://teen9xclub.forumvi.com/t123-topic))
+- **Bổng có hết cửa trước Nga My kiếm không?** Có người chơi Việt nhớ rằng Bổng mặc đủ kháng, đánh rồi lùi, vẫn thắng được. (lời kể, [voz 2024](https://voz.vn/t/mon-phai-nao-da-di-nang-nhat-vltk1-thoi-do.937782/))
+
 **Người khác khắc chế Cái Bang thế nào:** Teen9xclub viết rằng gặp Phi Long Tại Thiên hay Thiên Hạ Vô Cẩu thì “không có cách hiệu quả nhất”, lời khuyên đùa là “cầu cứu hệ Thủy”. Trên thực tế, đối thủ khắc chế Cái Bang bằng ba cách: dồn kháng hỏa (người chơi 2004 nói kháng hỏa trên 70 là Chưởng hết đất diễn), chạy nhanh hoặc cưỡi ngựa để rồng không đuổi kịp, và phản đòn (La Hán Trận).[3][4]
 
 ### 8. Tống Kim, liên đấu, công thành, boss
 
 - **Tống Kim và công thành:** Theo định vị gốc, Chưởng là “vua đánh đông người”. Bài 17173 năm 2006 cảnh báo rằng nếu đổi lấy sát thương bằng đồ Hoàng Kim Chưởng thì trong bang chiến và Tống Kim “giết nhiều hơn nhưng chết cũng nhanh hơn”. Các blog Việt gần đây xếp Chưởng vào nhóm dễ lên top Tống Kim, nhưng những blog này viết về server tư nhân hoặc phiên bản sau 2010, nên chỉ để tham khảo.[30][31]
 - **Liên đấu / song đấu, Boss Sát Thủ, boss Hoàng Kim:** Chưa tìm được nguồn trong giai đoạn 2005–2010 bàn cụ thể về vai trò của Cái Bang. Không có dữ liệu nên bài không suy diễn.
+
+> **Bổ sung** (17173 2006, nguồn Việt 2007 và lời kể), lấp một phần chỗ thiếu ở trên:
+
+- **Tống Kim trung cấp, Chưởng cấp 89:** hạ Đường Môn phi đao trước, rồi tới Thiên Nhẫn đứng sau ném lửa, vì hai nhóm này gây hại nhất cho đồng đội. Sau đó mới thả rồng vào đám đông. ([10/2006](https://news.17173.com/z/jx/content/2006-10-10/1160452563.shtml))
+- **Quy mô trận:** một Chưởng cấp 150 cho rằng phái mạnh nhất ở trận vừa và nhỏ. Trên trăm người thì Võ Đang khí và Côn Lôn đao hơn. Người này sợ nhất Nga My kiếm có kiếm nhảy mốc tốc. ([10/2006](https://news.17173.com/z/jx/content/2006-10-10/1160452972.shtml))
+- **Bổng trong Tống Kim** (lời kể, [video](https://youtu.be/56QzQysmjtU)): khác hẳn bên ngoài nhờ thuốc tốc độ và thuốc tăng sức. Hay đi cùng một Nga My buff, người này vừa bật vòng sáng vừa dùng Phong Sương làm chậm địch.
+- **Liên đấu, Chưởng:** mang khoảng 40 bình máu thường và 20 Ngũ Hoa nếu đồ đã đủ chuyển sát thương thành nội lực. Chạy vòng cho đối thủ cạn thuốc là lối thắng chính. ([10/2006](https://news.17173.com/z/jx/content/2006-10-15/1160879298.shtml))
+- **Boss Hoàng Kim** (movodanh, 12/2007): xếp **thứ hai** trong mười phái, Rồng hơn Bổng. Kháng cao nên có thể đánh một mình nếu boss không khắc hệ. Hợp nhất với Cổ Bách (chạy né được đòn) và Diệu Như. Cũng vì sát thương cao, Cái Bang là mục tiêu bị Nga My, Thúy Yên của đội khác đồ sát trước. ([movodanh](https://movodanh.forumvi.com/t58-topic))
 
 ### 9. Thay đổi cân bằng theo thời gian
 
@@ -266,3 +330,5 @@ Nguồn công khai rất ít. Có một bài 52pk năm 2006 do một người ch
 35. [Cái Bang toàn tập](https://volam2d.blogspot.com/2014/09/cai-bang-toan-tap.html)
 36. [---:::: Nhung tinh nang moi - Tinh Nghia Giang Ho ::::::-----](http://img.zing.vn/volam/html/nhungtinhnangmoi/kynangcap120_cb.html)
 37. [120级技能详解 - 武功技能 - 剑侠情缘网络版 - 金山游戏官方论坛 - 金山逍遥Xoyo.Com](https://jx.bbs.xoyo.com/forum.php?mod=viewthread&tid=23224153)
+
+**Nguồn của các đoạn Bổ sung:** [teen9xclub.forumvi.com](https://teen9xclub.forumvi.com/t123-topic) (đăng lại 2010) và [movodanh.forumvi.com](https://movodanh.forumvi.com/t58-topic) (12/2007), hai nơi này có nhiều đoạn chép của nhau; các bài 17173 năm 2006–2007 như link trong bài; [voz.vn](https://voz.vn/t/mon-phai-nao-da-di-nang-nhat-vltk1-thoi-do.937782/) (2024, hồi tưởng); kênh YouTube Đức Đại Điểu ([Rồng](https://youtu.be/Na8pFHdFTTI), [Bổng](https://youtu.be/56QzQysmjtU), [Rồng và Bổng toàn tập](https://youtu.be/uFZTnL22TDQ)), là lời kể, video quay trên bản mobile nên chỉ lấy cách chơi.

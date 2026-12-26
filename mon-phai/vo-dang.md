@@ -104,6 +104,15 @@ Blog VN cũng khuyên mua giày có tốc chạy ≥32% để tiết kiệm đi�
 
 **Mua chiêu 90 sớm:** bài 52pk (2004) khuyên Kiếm Võ Đang đến cấp 80 thì mua sách Nhân Kiếm Hợp Nhất, giá khoảng 1.000 vạn lượng, để cày độ thuần thục trước.[14]
 
+> **Bổ sung** (lời kể, kênh YouTube Đức Đại Điểu, video 2024 nhắc lại cách chơi bản 2005). Có vài chỗ khác với blog Việt 2006 ở trên:
+
+- **Khí:** cộng Nội công tới mức đủ dùng rồi dồn phần còn lại vào Sinh khí. Dồn hết vào Nội công thì yếu, vì bơm máu không kịp. Ý này đứng về phía bài Sina 2005. ([video](https://youtu.be/lvkrGQ9UNq0))
+- **Khí và Tọa Vọng:** Quyền Pháp để cuối, dư điểm mới cộng. Khi đã cộng Quyền Pháp thì tính sao cho tỷ lệ đỡ còn lại khoảng 75%. Thứ tự: Tọa Vọng vừa đủ, Thái Cực tối đa, Vô Ngã Vô Kiếm, Bác Cập Nhi Phục, Nộ Lôi Chỉ. (cùng video)
+- **Kiếm và Tọa Vọng:** khoảng 9 điểm, đỡ chừng 80% là đủ. ([video](https://youtu.be/v-xR2PopJI4))
+- **Kiếm và Thê Vân Tung:** nên lên 20, vì nhánh này sống nhờ đuổi kịp và ép đối thủ. Blog 2006 thì khuyên mua giày nhanh để tiết kiệm điểm. (cùng video)
+- **Kiếm và chiêu hỗ trợ:** sau Thái Cực thì tối đa Kiếm Phi Kinh Thiên trước Tam Hoàn, vì Kiếm Phi cộng cho thức Huyền Nhất Vô Tượng của Nhân Kiếm. Thương Hải để cuối. (cùng video)
+- **Kiếm và chính xác:** phải đủ cao thì đâm mới giữ được người, đừng chỉ lo sát thương. (cùng video)
+
 ### 4. Cơ chế riêng
 
 - **Hộ thể bằng nội lực.** Khi bật Tọa Vọng, một phần sát thương sẽ trừ vào nội lực thay vì máu. Tỷ lệ đó là 25/37/50/62/75% ở cấp 1–5, sau đó mỗi cấp chỉ thêm khoảng 1–2% cho tới 99% ở cấp 20. NubaGame mô tả chiêu này là "dùng Nội lực bổ khuyết cho Sinh lực".[20]
@@ -120,6 +129,12 @@ Blog VN cũng khuyên mua giày có tốc chạy ≥32% để tiết kiệm đi�
    - Với Thái Cực 30 (+65%), kiếm 20% hay 30% tốc độ đánh đều cho 9 khung hình mỗi đòn, tức khoảng 2 đòn mỗi giây.[13]
    - Kết luận của bài: kiếm 30% không hơn kiếm 20% với Võ Đang. Đây là suy luận của người chơi, chưa có nguồn chính thức xác nhận.
 - **Thiên Địa Vô Cực khó dồn chiêu.** Chiêu đánh 2 đợt, và theo bài test của Sina (2004) thì đợt sau chưa ra hết sẽ không thi triển được chiêu kế tiếp. Vì vậy người chơi phải xen Vô Ngã Vô Kiếm (không có giãn cách) vào giữa.
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Sát thương của Thiên Địa Vô Cực đều đều**, không có đòn vọt lên như chí mạng. Vì vậy Khí cần đồ cộng cấp kỹ năng hơn là đồ cộng thêm chút lôi sát. ([video](https://youtu.be/lvkrGQ9UNq0))
+- **Dòng chuyển sát thương thành nội lực** cũng hợp với Khí: bị đánh thì được trả lại nội lực, đỡ cạn bất ngờ. Dòng này phải có trên nhiều món mới thấy tác dụng. (video về bản mobile, [video](https://youtu.be/Qc5KQqAoVFQ))
+- **Quyền Pháp bản đầu:** tác giả nhớ ở bản đầu tiên chiêu này chưa trừ tỷ lệ đỡ của Tọa Vọng. Bảng 17173 ở trên đã ghi có trừ, và chưa có nguồn nào khác xác nhận lời nhớ này. (cùng video)
 
 ### 5. Luyện công
 
@@ -143,6 +158,8 @@ Theo blog VN (2006):
    - Kiếm dùng Kiếm Phi Kinh Thiên, sau đó là Tam Hoàn Thao Nguyệt.
 - **Tốc độ lên cấp:** Sina (2004) xác nhận Khí Võ Đang lên cấp nhanh hơn.[9]
 - **Lời khuyên của blog VN 2015 (bối cảnh máy chủ riêng):** Kiếm Võ Đang chỉ thật sự tốt từ khoảng cấp 120.[13]
+
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu). Khí Võ Đang tự luyện lúc đầu rất cực, thường phải có người kéo cho tới khi đủ Thái Cực và Tọa Vọng. ([video](https://youtu.be/lvkrGQ9UNq0))
 
 ### 6. Trang bị
 
@@ -196,6 +213,13 @@ Theo blog VN (2006):
 - **Khung kháng tham khảo** (blog fan, không rõ năm): phòng thủ vật lý 100, kháng lôi 94, kháng hỏa 80, kháng độc 25.[28]
 - **Kinh nghiệm từ máy chủ riêng** (blog 2015): Kiếm Võ Đang nên có tổng 50–55% chuyển sát thương thành nội lực và giữ Tọa Vọng ở mức đỡ 62–64%.[13]
 
+> **Bổ sung** (lời kể, kênh Đức Đại Điểu):
+
+- **Kiếm cho Khí:** chưa có Lăng Nhạc Thái Cực Kiếm thì nên cầm kiếm hệ Thủy có kháng hỏa, giảm choáng và nhiều sinh lực. Hai Khí đánh nhau, người cầm kiếm lôi sát nội công thường thua. Ý này khác bảng ngân sách ở trên. ([video](https://youtu.be/lvkrGQ9UNq0))
+- **Kiếm Võ Đang chưa có Chân Vũ Kiếm:** dùng kiếm hệ Thủy 30% tốc độ đánh, băng sát cao, kèm giảm choáng. ([video](https://youtu.be/v-xR2PopJI4))
+- **Đổi đồ theo đối thủ:** gặp Thiên Vương thì thêm đồ giảm làm chậm và thay áo Định Quốc để lấy dòng phục hồi. (cùng video)
+- **Khí gặp Nga My Chưởng:** thiếu đồ giảm làm chậm thì bị bắn đến không nhấc tay nổi, dù Thổ khắc Thủy. (video về bản mobile, [video](https://youtu.be/qSvtkuRRN60))
+
 ### 7. PK
 
 **Combo và cách đánh** (kinh nghiệm người chơi TQ 2004–2005):
@@ -212,6 +236,14 @@ Theo blog VN (2006):
    - Nếu Tọa Vọng max, nên ưu tiên thuốc hồi nội.
    - Trong Tống Kim nên mang Phi Tốc Hoàn (theo một bài 2016, bối cảnh không rõ).[39]
 - **"Đấm cua":** không tìm thấy nguồn nào xác nhận thuật ngữ này gắn với Võ Đang trong VLTK1, nên bài không mô tả.
+
+> **Bổ sung** (nguồn Việt: teen9xclub đăng lại 2010, và lời kể):
+
+- **Kiếm nên xen đòn đâm thường** với Nhân Kiếm để đối thủ giật liên tục, đừng chỉ giữ chuột phải mà đuổi. (lời kể, [video](https://youtu.be/v-xR2PopJI4))
+- **Gặp người đánh rồi chạy:** đặt Thiên Địa Vô Cực chặn đường, hoặc dùng Kiếm Phi Kinh Thiên nếu đi thuần ngoại công. ([teen9xclub](https://teen9xclub.forumvi.com/t127-topic))
+- **Khí cũng có đòn kết liễu ở tầm gần:** Vô Ngã Vô Kiếm bắn sát người để các tia kiếm trúng cả chùm thì đau hơn hẳn Thiên Địa Vô Cực. Vậy "luôn giữ khoảng cách" không phải lúc nào cũng đúng. (lời kể, [video](https://youtu.be/lvkrGQ9UNq0))
+- **Khí mượn Nhân Kiếm:** cầm kiếm băng sát, đâm vài nhát Nhân Kiếm cho đối thủ kẹt lại rồi dí Vô Ngã Vô Kiếm. Không cần cộng điểm cho nhánh Kiếm. (lời kể, video về bản mobile, [video](https://youtu.be/Cze_GRqh7kY))
+- **Thiên Vương gặp Kiếm Võ Đang:** một người chơi Thiên Vương ước mình thắng 6 phần 10, và khuyên dùng chùy. Thương và đao thì khó đọ. Người này thấy Khí dễ đánh hơn Kiếm nhiều. ([teen9xclub](https://teen9xclub.forumvi.com/t123-topic))
 
 **Bảng đối đầu.** Số liệu là "tỷ lệ thắng" tự đánh giá của người chơi, trích từ bài 52pk 02/12/2004 (nhiều góc nhìn) và bài 17173 22/11/2005 (một Kiếm Võ Đang cấp 119). Không phải thống kê.
 
@@ -239,6 +271,14 @@ Ghi chú về hệ Mộc: người chơi Kiếm Võ Đang (17173, 2005) cho rằ
 - **Săn boss, Boss Sát Thủ:** không tìm được hướng dẫn riêng cho Võ Đang trong 2005–2010. Cũng chưa xác nhận được Boss Sát Thủ ra cùng bản Sơn Hà Xã Tắc. Về lý thuyết, Tọa Vọng giúp chịu đòn boss, nhưng đây là suy luận, không có nguồn.
 - **Liên đấu:** không có tư liệu riêng về Võ Đang.
 
+> **Bổ sung** (nguồn Việt: movodanh 12/2007 và teen9xclub; và lời kể):
+
+- **Boss Hoàng Kim:** Thiên Địa Vô Cực là chiêu chính, Nhân Kiếm chỉ ổn khi người chơi rất giỏi. ([movodanh](https://movodanh.forumvi.com/t58-topic))
+- **Boss hợp:** hệ Thủy, gồm Diệu Như, Hà Linh Phiêu, Yến Hiểu Trái. Đội săn Hà Linh Phiêu được gợi ý tới 4 Võ Đang, và chủ đội nên là Võ Đang hoặc Côn Lôn.
+- **Boss nên tránh:** Đường Môn và Ngũ Độc, vì độc trừ thẳng vào máu, Tọa Vọng không đỡ được. Trương Tông Chính cũng nguy hiểm khi đứng gần.
+- **Chiêu 120:** một bài viết lúc chiêu còn là dự kiến cho rằng thời hoàng kim của Võ Đang đã hết, nhưng Kiếm cấp cao đồ tốt vẫn rất đáng sợ. ([teen9xclub](https://teen9xclub.forumvi.com/t115-topic))
+- **Tống Kim:** Khí được kể là bậc thầy hỗn chiến. Thuốc tăng tốc nhận trong Tống Kim mới tăng tốc xuất chiêu nội công, Phi Tốc Hoàn bên ngoài thì chỉ tăng ngoại công. (lời kể, [video](https://youtu.be/lvkrGQ9UNq0))
+
 ### 9. Lịch sử cân bằng, TQ và VN
 
 | Thời điểm | Sự kiện | Nguồn |
@@ -264,6 +304,8 @@ Phía Việt Nam chạy chậm hơn TQ khoảng 1 năm và dùng lại bộ kỹ
 - **TQ:**
    - Một người chơi máy chủ 10-1 chia sẻ build Kiếm Võ Đang cấp 119.
    - Một người chơi máy chủ 4-1/4-2 kể chuyện bị Thiên Vương "thử xem giết Võ Đang có dễ không".[38]
+
+> **Bổ sung** (lời kể). Người chơi Kiếm Võ Đang hay nhắc câu "Nhất Vân Long, nhì Nhân Kiếm": đánh đơn chỉ chịu xếp sau Chiến Nhẫn. ([video](https://youtu.be/v-xR2PopJI4)) Kênh này cũng nhớ có người đẩy Thiên Địa Vô Cực lên cấp 29 nhờ vũ khí cộng kỹ năng, nhẫn Vô Danh và ngọc bội Lăng Nhạc, khớp với chuyện kể bên trên. ([video](https://youtu.be/lvkrGQ9UNq0))
 
 ### 11. So sánh với Côn Lôn và chọn nhánh
 
@@ -359,3 +401,5 @@ Luôn tránh đánh trực diện với hệ Mộc. Gặp Thiên Vương và Thi
 53. [Ngoài nhẫn Vô Danh, ai cũng mong 4 trang bị này sẽ trở lại trong Võ Lâm Returns](https://gamek.vn/ngoai-nhan-vo-danh-ai-cung-mong-4-trang-bi-nay-se-tro-lai-trong-vo-lam-returns-2016102512080362.chn)
 54. [Võ Lâm Truyền Kỳ 2.0](https://vltk20.vnggames.com/tin-tuc/tinh-nang/bo-ky-nang-120-cua-cac-mon-phai.html)
 55. [[Võ lâm] - Kĩ năng PK các phái](https://teen9xclub.forumvi.com/t127-topic)
+
+**Nguồn của các đoạn Bổ sung:** teen9xclub.forumvi.com (đăng lại 2010: [t115](https://teen9xclub.forumvi.com/t115-topic), [t123](https://teen9xclub.forumvi.com/t123-topic), [t127](https://teen9xclub.forumvi.com/t127-topic)) và [movodanh.forumvi.com](https://movodanh.forumvi.com/t58-topic) (2007), hai nơi này có nhiều đoạn chép của nhau; kênh YouTube Đức Đại Điểu: [Võ Đang Khí](https://youtu.be/lvkrGQ9UNq0), [Võ Đang Kiếm](https://youtu.be/v-xR2PopJI4), [Khí và máu:nội lực](https://youtu.be/Qc5KQqAoVFQ), [Quyền hay Kiếm](https://youtu.be/qSvtkuRRN60), [Kiếm kết hợp Quyền](https://youtu.be/Cze_GRqh7kY).
