@@ -38,6 +38,7 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 
 ### Trang bị và rơi đồ
 
+- [Đồ tím (trang bị Huyền Tinh)](trang-bi/do-tim.md)
 - [Quái, boss xanh và rơi đồ](trang-bi/quai-boss-xanh-roi-do.md)
 - [Đồ xanh có dòng Kỹ năng vốn có](trang-bi/do-xanh-ky-nang-von-co.md) và [phần bổ sung](trang-bi/do-xanh-ky-nang-von-co-bo-sung.md)
 - [Ngựa](trang-bi/ngua.md)
@@ -60,7 +61,7 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 
 ## Đang soạn
 
-Đồ tím (trang bị Huyền Tinh), nhiệm vụ môn phái, tốc độ lên cấp.
+Nhiệm vụ môn phái, tốc độ lên cấp.
 
 ## Góp ý
 
