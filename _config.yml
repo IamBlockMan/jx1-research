@@ -1,0 +1,270 @@
+title: "Tư liệu Võ Lâm Truyền Kỳ 1"
+description: "Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 bản PC giai đoạn 2005–2010, đối chiếu nguồn Việt Nam và Trung Quốc."
+lang: vi
+remote_theme: just-the-docs/just-the-docs
+
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+  button: true
+
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Về đầu trang"
+
+aux_links:
+  "Repo trên GitHub":
+    - "https://github.com/IamBlockMan/jx1-research"
+aux_links_new_tab: true
+
+gh_edit_link: true
+gh_edit_link_text: "Sửa trang này trên GitHub"
+gh_edit_repository: "https://github.com/IamBlockMan/jx1-research"
+gh_edit_branch: "main"
+gh_edit_view_mode: "edit"
+
+footer_content: "Không phải trang chính thức, không liên quan tới VNG hay Kingsoft. Nội dung theo giấy phép CC BY 4.0."
+
+# Tiêu đề ngắn và nhóm cho từng bài, khai báo ở đây để không phải sửa các tệp bài viết.
+defaults:
+  - scope:
+      path: "mon-phai/thieu-lam.md"
+    values:
+      title: "Thiếu Lâm"
+      parent: "Môn phái"
+      nav_order: 1
+  - scope:
+      path: "mon-phai/thien-vuong.md"
+    values:
+      title: "Thiên Vương"
+      parent: "Môn phái"
+      nav_order: 2
+  - scope:
+      path: "mon-phai/duong-mon.md"
+    values:
+      title: "Đường Môn"
+      parent: "Môn phái"
+      nav_order: 3
+  - scope:
+      path: "mon-phai/ngu-doc.md"
+    values:
+      title: "Ngũ Độc"
+      parent: "Môn phái"
+      nav_order: 4
+  - scope:
+      path: "mon-phai/nga-mi.md"
+    values:
+      title: "Nga Mi"
+      parent: "Môn phái"
+      nav_order: 5
+  - scope:
+      path: "mon-phai/thuy-yen.md"
+    values:
+      title: "Thúy Yên"
+      parent: "Môn phái"
+      nav_order: 6
+  - scope:
+      path: "mon-phai/cai-bang.md"
+    values:
+      title: "Cái Bang"
+      parent: "Môn phái"
+      nav_order: 7
+  - scope:
+      path: "mon-phai/thien-nhan.md"
+    values:
+      title: "Thiên Nhẫn"
+      parent: "Môn phái"
+      nav_order: 8
+  - scope:
+      path: "mon-phai/vo-dang.md"
+    values:
+      title: "Võ Đang"
+      parent: "Môn phái"
+      nav_order: 9
+  - scope:
+      path: "mon-phai/con-lon.md"
+    values:
+      title: "Côn Lôn"
+      parent: "Môn phái"
+      nav_order: 10
+  - scope:
+      path: "hoang-kim-mon-phai/thieu-lam.md"
+    values:
+      title: "Hoàng Kim Thiếu Lâm"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 1
+  - scope:
+      path: "hoang-kim-mon-phai/thien-vuong.md"
+    values:
+      title: "Hoàng Kim Thiên Vương"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 2
+  - scope:
+      path: "hoang-kim-mon-phai/duong-mon.md"
+    values:
+      title: "Hoàng Kim Đường Môn"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 3
+  - scope:
+      path: "hoang-kim-mon-phai/ngu-doc.md"
+    values:
+      title: "Hoàng Kim Ngũ Độc"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 4
+  - scope:
+      path: "hoang-kim-mon-phai/nga-mi.md"
+    values:
+      title: "Hoàng Kim Nga Mi"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 5
+  - scope:
+      path: "hoang-kim-mon-phai/thuy-yen.md"
+    values:
+      title: "Hoàng Kim Thúy Yên"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 6
+  - scope:
+      path: "hoang-kim-mon-phai/cai-bang.md"
+    values:
+      title: "Hoàng Kim Cái Bang"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 7
+  - scope:
+      path: "hoang-kim-mon-phai/thien-nhan.md"
+    values:
+      title: "Hoàng Kim Thiên Nhẫn"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 8
+  - scope:
+      path: "hoang-kim-mon-phai/vo-dang.md"
+    values:
+      title: "Hoàng Kim Võ Đang"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 9
+  - scope:
+      path: "hoang-kim-mon-phai/con-lon.md"
+    values:
+      title: "Hoàng Kim Côn Lôn"
+      parent: "Hoàng Kim môn phái"
+      nav_order: 10
+  - scope:
+      path: "su-kien/tong-kim.md"
+    values:
+      title: "Tống Kim: luật chơi, điểm, phần thưởng"
+      parent: "Sự kiện"
+      nav_order: 1
+  - scope:
+      path: "su-kien/tong-kim-cach-danh.md"
+    values:
+      title: "Tống Kim: cách đánh theo nhánh phái"
+      parent: "Sự kiện"
+      nav_order: 2
+  - scope:
+      path: "su-kien/lien-dau.md"
+    values:
+      title: "Võ Lâm Liên Đấu"
+      parent: "Sự kiện"
+      nav_order: 3
+  - scope:
+      path: "su-kien/phong-lang-do-mac-bac.md"
+    values:
+      title: "Phong Lăng Độ và Mạc Bắc Thảo Nguyên"
+      parent: "Sự kiện"
+      nav_order: 4
+  - scope:
+      path: "su-kien/boss-sat-thu.md"
+    values:
+      title: "Boss Sát Thủ"
+      parent: "Sự kiện"
+      nav_order: 5
+  - scope:
+      path: "nhiem-vu/da-tau.md"
+    values:
+      title: "Dã Tẩu"
+      parent: "Nhiệm vụ"
+      nav_order: 1
+  - scope:
+      path: "nhiem-vu/hoang-kim.md"
+    values:
+      title: "Nhiệm vụ Hoàng Kim"
+      parent: "Nhiệm vụ"
+      nav_order: 2
+  - scope:
+      path: "nhiem-vu/phuc-duyen-danh-vong.md"
+    values:
+      title: "Phúc Duyên và Danh Vọng"
+      parent: "Nhiệm vụ"
+      nav_order: 3
+  - scope:
+      path: "nhiem-vu/han-ngu-ong-quai-manh-o-thon.md"
+    values:
+      title: "Hàn Ngư Ông và quái mạnh quanh các thôn"
+      parent: "Nhiệm vụ"
+      nav_order: 4
+  - scope:
+      path: "trang-bi/do-tim.md"
+    values:
+      title: "Đồ tím (trang bị Huyền Tinh)"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 1
+  - scope:
+      path: "trang-bi/quai-boss-xanh-roi-do.md"
+    values:
+      title: "Quái, boss xanh và rơi đồ"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 2
+  - scope:
+      path: "trang-bi/do-xanh-ky-nang-von-co.md"
+    values:
+      title: "Đồ xanh có dòng Kỹ năng vốn có"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 3
+  - scope:
+      path: "trang-bi/do-xanh-ky-nang-von-co-bo-sung.md"
+    values:
+      title: "Đồ xanh Kỹ năng vốn có: phần bổ sung"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 4
+  - scope:
+      path: "trang-bi/ngua.md"
+    values:
+      title: "Ngựa"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 5
+  - scope:
+      path: "kinh-te-xa-hoi/cho.md"
+    values:
+      title: "Chợ"
+      parent: "Kinh tế và đời sống"
+      nav_order: 1
+  - scope:
+      path: "kinh-te-xa-hoi/ky-tran-cac.md"
+    values:
+      title: "Kỳ Trân Các"
+      parent: "Kinh tế và đời sống"
+      nav_order: 2
+  - scope:
+      path: "kinh-te-xa-hoi/bang-hoi.md"
+    values:
+      title: "Bang hội"
+      parent: "Kinh tế và đời sống"
+      nav_order: 3
+  - scope:
+      path: "kinh-te-xa-hoi/kenh-chat.md"
+    values:
+      title: "Kênh chat"
+      parent: "Kinh tế và đời sống"
+      nav_order: 4
+  - scope:
+      path: "kinh-te-xa-hoi/dat-ten-nhan-vat.md"
+    values:
+      title: "Cách đặt tên nhân vật"
+      parent: "Kinh tế và đời sống"
+      nav_order: 5
+  - scope:
+      path: "kinh-te-xa-hoi/vong-sang-danh-hieu.md"
+    values:
+      title: "Vòng sáng và danh hiệu"
+      parent: "Kinh tế và đời sống"
+      nav_order: 6
