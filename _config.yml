@@ -251,6 +251,12 @@ defaults:
       parent: "Kinh tế và đời sống"
       nav_order: 3
   - scope:
+      path: "kinh-te-xa-hoi/bieu-tuong-chat.md"
+    values:
+      title: "Biểu tượng cảm xúc khi chat"
+      parent: "Kinh tế và đời sống"
+      nav_order: 7
+  - scope:
       path: "kinh-te-xa-hoi/kenh-chat.md"
     values:
       title: "Kênh chat"
