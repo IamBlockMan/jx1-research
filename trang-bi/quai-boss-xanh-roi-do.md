@@ -2,6 +2,7 @@
 
 > Tư liệu do người chơi soạn, không phải trang chính thức. Bản PC, giai đoạn 2005–2010.
 > Đoạn mở đầu bằng **Bổ sung** được thêm sau bài gốc.
+> Xem thêm: [Sát thương quái thường và boss xanh](quai-sat-thuong-boss-xanh.md), có bảng máu và kinh nghiệm quái theo cấp (17173) và ngũ hành theo bãi (52pk 2007, bản nguyên).
 
 Không có tỉ lệ rơi đồ chính thức: cả VinaGame lẫn Kingsoft/西山居 đều chưa từng công bố con số phần trăm nào cho quái thường hay boss xanh. Thứ duy nhất có văn bản chính thức là mô tả định tính. Theo thông cáo của Kingsoft do Sina Games đăng ngày 23/07/2004 và 52pk đăng lại ngày 26/07/2004 (ghi nguồn "游戏官方供稿 / 作者：金山"), boss xanh (蓝色怪物/蓝怪) là quái mạnh hơn quái thường một chút, mỗi con chết rơi "nhiều đống tiền và trang bị". Ngoài ra nó có thể rơi Thủy Tinh, Tinh Hồng Bảo Thạch (猩红宝石), Võ Lâm Mật Tịch, Tẩy Tủy Kinh, và ở bản đồ trên cấp 80 thì có thêm sách kỹ năng 90 cùng đồ tiểu hoàng kim An Bang/Định Quốc.
 
@@ -148,7 +149,7 @@ So sánh: bản Trung có thông cáo chính thức mô tả boss xanh (2004), c
 
 ## Lưu ý khi dùng
 
-- Bảng ngũ hành của 52pk bị lỗi định dạng khi trích xuất; vị trí các cột phần trăm là do người soạn suy ra từ khoảng trống.
+- Bảng ngũ hành của 52pk bị lỗi định dạng khi trích xuất; vị trí các cột phần trăm là do người soạn suy ra từ khoảng trống. *(Bổ sung: đã đối chiếu với bản nguyên, các dòng cấp 25 và 35 ở trên đều đúng; xem mục B2 của [bài bổ sung](quai-sat-thuong-boss-xanh.md).)*
 - Tên địa danh Trung–Việt (伏牛山 = Phục Ngưu Sơn, 风陵 = Phong Lăng Độ...) là phiên âm thông dụng, không có bảng đối chiếu chính thức.
 - Ngưỡng "cấp 54 không còn kinh nghiệm" và mọi lời khuyên về bãi luyện là trải nghiệm cá nhân năm 2003–2004 trên server Trung Quốc, có thể đã thay đổi theo các bản cập nhật.
 - Không tìm được: thời gian hồi sinh quái, thời gian hồi boss xanh, công thức chia kinh nghiệm tổ đội, quy tắc bảo hộ đồ của VLTK1, và bất kỳ bảng thống kê rơi đồ nào có cỡ mẫu.

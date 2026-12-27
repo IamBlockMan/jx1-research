@@ -215,23 +215,29 @@ defaults:
       parent: "Trang bị và rơi đồ"
       nav_order: 2
   - scope:
+      path: "trang-bi/quai-sat-thuong-boss-xanh.md"
+    values:
+      title: "Sát thương quái thường và boss xanh"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 3
+  - scope:
       path: "trang-bi/do-xanh-ky-nang-von-co.md"
     values:
       title: "Đồ xanh có dòng Kỹ năng vốn có"
       parent: "Trang bị và rơi đồ"
-      nav_order: 3
+      nav_order: 4
   - scope:
       path: "trang-bi/do-xanh-ky-nang-von-co-bo-sung.md"
     values:
       title: "Đồ xanh Kỹ năng vốn có: phần bổ sung"
       parent: "Trang bị và rơi đồ"
-      nav_order: 4
+      nav_order: 5
   - scope:
       path: "trang-bi/ngua.md"
     values:
       title: "Ngựa"
       parent: "Trang bị và rơi đồ"
-      nav_order: 5
+      nav_order: 6
   - scope:
       path: "kinh-te-xa-hoi/cho.md"
     values:
