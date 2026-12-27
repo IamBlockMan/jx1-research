@@ -3,6 +3,8 @@
 > Tư liệu do người chơi soạn, không phải trang chính thức. Bản PC, giai đoạn 2005–2010.
 > Đoạn mở đầu bằng **Bổ sung** được thêm sau bài gốc.
 
+Xem thêm: [Phòng thủ vật lý và Ngũ Độc luyện công một mình](phong-thu-vat-ly-va-ngu-doc-solo.md), giá đồ PTVL so với các dòng kháng (chợ 2004).
+
 Có, đồ xanh thật sự từng mang dòng "Kỹ năng (võ công) vốn có +N cấp". Báo chí Việt Nam giai đoạn 2007–2008 đã ghi lại những món cụ thể ở hai ô: **nhẫn** (Toàn Thạch Giới Chỉ +2) và **vũ khí** (chùy xanh +2, vũ khí +2).[1] Mức phổ biến là +1, mức +2 cực hiếm. Ở các ô áo, mũ, dây chuyền, ngọc bội, bao tay, thắt lưng và giày, người soạn **không tìm được bằng chứng** nào về đồ xanh mang dòng này.
 
 **Lưu ý trước khi đọc:** bài này tổng hợp từ các nguồn đọc được trên mạng, nên các điểm "không tìm thấy" chưa phải kết luận cuối cùng.

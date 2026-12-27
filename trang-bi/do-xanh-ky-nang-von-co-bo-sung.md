@@ -3,6 +3,8 @@
 > Tư liệu do người chơi soạn, không phải trang chính thức. Bản PC, giai đoạn 2005–2010.
 > Đoạn mở đầu bằng **Bổ sung** được thêm sau bài gốc.
 
+Xem thêm: [Phòng thủ vật lý và Ngũ Độc luyện công một mình](phong-thu-vat-ly-va-ngu-doc-solo.md), giá đồ PTVL so với các dòng kháng (chợ 2004).
+
 Phần bổ sung này lấp được phần lớn mục 1, 2, 4 và 5. Mục 3, 6 và 8 vẫn chưa có nguồn đủ tin. Kết quả chính là ở bản Trung Quốc có bằng chứng chính thức: chuyên trang Sina từ ngày 12/3/2004 ghi dòng "增加所有武功技能等级" (tăng cấp mọi võ công) là thuộc tính đặc biệt của **nhẫn**.[1] Phiên bản lúc đó còn trước Sơn Hà Xã Tắc.
 
 Một số nguồn chỉ đọc được qua đoạn trích của trang tìm kiếm, không mở được toàn văn; các chỗ đó đều ghi rõ.

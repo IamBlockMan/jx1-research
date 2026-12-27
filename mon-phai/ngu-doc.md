@@ -3,7 +3,7 @@
 > Tư liệu người chơi soạn, không phải trang chính thức. Bản PC, giai đoạn 2005–2010.
 > Đoạn mở đầu bằng **Bổ sung** được thêm sau từ nguồn người chơi Việt và video, để phân biệt với bài gốc.
 
-Xem thêm: [Hoàng Kim Môn Phái Ngũ Độc](../hoang-kim-mon-phai/ngu-doc.md), chỉ số đủ 15 món.
+Xem thêm: [Hoàng Kim Môn Phái Ngũ Độc](../hoang-kim-mon-phai/ngu-doc.md), chỉ số đủ 15 món; [Phòng thủ vật lý và Ngũ Độc luyện công một mình](../trang-bi/phong-thu-vat-ly-va-ngu-doc-solo.md), giá đồ PTVL và lời kể luyện công từng mốc cấp.
 
 Kết luận chính: trong VLTK1 bản PC giai đoạn 2005–2010, Ngũ Độc là phái hệ Mộc, đánh xa, sống nhờ độc cộng dồn và bùa giảm kháng. Phái đi theo ba nhánh: Chưởng (掌毒, nội công), Đao (刀毒, ngoại công, đánh được trên ngựa) và Bùa (诅咒毒). Thực tế mạnh nhất là nhánh chính kết hợp 1–2 bùa. Ngũ Độc luyện công rẻ và nhanh, đánh đơn rất khó chịu nếu đối thủ không chuẩn bị kháng độc, nhưng yếu trong đánh nhóm và bị hệ Kim (Thiên Vương, Thiếu Lâm) khắc chế. Sức mạnh của phái phụ thuộc rất lớn vào việc đối thủ có trang bị "kháng độc + giảm thời gian trúng độc" hay không.
 
@@ -149,6 +149,14 @@ Mẫu chỉ số kháng đi kèm: phòng thủ vật lý 137, kháng hỏa 85, k
    - Cấp 7x: Lâm Du Quan.
    - Cấp 8x: Vô Danh Động, Lưỡng Thủy Động, Thanh Khê Động.
 - **Trang bị luyện công:** ưu tiên vũ khí có nội độc (cho Vô Hình và Chưởng Pháp) hoặc đao tốc đánh cao. Một người chơi Đao dùng "đại phong đao" (大风刀) 30% tốc đánh (52pk, 2004).
+
+> **Bổ sung 2** (từ [bài PTVL và luyện công một mình](../trang-bi/phong-thu-vat-ly-va-ngu-doc-solo.md), lời kể người chơi TQ 2004, chưa kiểm chéo ở server VN):
+> - **Mốc 16/7/2004 (bản "7.16"):** lời kể "cả thế giới yên tĩnh" (20 chưởng pháp + Vô Hình, cấp 30–40) là của **trước** mốc này. Theo 17173 (30/7/2005), ngày 19/7/2004 Kingsoft thu hẹp tiếp tầm Vô Hình; thời gian trúng độc bị rút ngắn, Bách Độc bị chỉnh thêm khoảng 7/2005. Sau mốc, chưởng độc suy tàn, hầu hết Ngũ Độc chuyển sang đao (52pk, 3/9/2004). VN mở năm 2005 nên nhận bản đã sau 7.16.
+> - **Từ cấp 30:** "1 Bách Độc + 1 Vô Hình" là đủ luyện cấp (Bách Độc cấp 1 tốn 10 nội lực, lên cấp 2 gần như không tăng lực đánh mà tốn 11; Vô Hình tốn 0). Không nên bỏ thêm điểm vào Bách Độc.
+> - **Quái lẻ đánh chậm:** Bách Độc là chiêu đánh bầy, thả ở góc dưới bên phải bầy quái; quái đứng lẻ (vd sa mạc) thì "rất bực", không hợp.
+> - **Nga My đi kèm:** Mộng Điệp cấp 20 hồi 10 nội lực mỗi nửa giây, cả ngày không về thành (mang 30 bình đỏ, 5 xanh); không có Nga My thì 25 đỏ, 10 xanh.
+> - **Cấp 80+ thiếu PTVL:** hệ Mộc bị âm PTVL (narga 2006), "PTVL âm bẩm sinh" (Sina 11/2004), VNG 6/2007 ghi PTVL của phái "càng lên cấp cao càng hạ thấp". Người chơi ở sa mạc cấp 80–90: "4 con quái là giết được tôi". Họ khuyên mua mũ/hộ uyển PTVL (11–15 PTVL giá 11–25 vạn thời 2004). Bài viết trên Sina 11/2004 cũng nói về 90+: đã có vài phái luyện nhanh hơn Ngũ Độc.
+> - **Bãi hợp:** 50–60 Thiên Tầm tầng 1–2 và 70–80 Long Nhãn Động (nhiều quái hệ Thổ, hệ Mộc khắc); 60–70 "bực nhất", không có động nào hợp hệ Mộc.
 
 > **Bổ sung** (nguồn Việt và lời kể). Cách cày quen thuộc từ cấp 30: cầm đao, bật Vô Hình Độc, lao vào bầy quái rồi vẩy Bách Độc. Cấp 10–29 dùng Độc Sa Chưởng cho cả hai nhánh, vì chỉ tốn 10 nội lực so với 20 của Huyết Đao.
 

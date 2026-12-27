@@ -221,6 +221,12 @@ defaults:
       parent: "Trang bị và rơi đồ"
       nav_order: 3
   - scope:
+      path: "trang-bi/phong-thu-vat-ly-va-ngu-doc-solo.md"
+    values:
+      title: "Phòng thủ vật lý và Ngũ Độc luyện công một mình"
+      parent: "Trang bị và rơi đồ"
+      nav_order: 7
+  - scope:
       path: "trang-bi/do-xanh-ky-nang-von-co.md"
     values:
       title: "Đồ xanh có dòng Kỹ năng vốn có"

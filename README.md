@@ -41,6 +41,7 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 - [Đồ tím (trang bị Huyền Tinh)](trang-bi/do-tim.md)
 - [Quái, boss xanh và rơi đồ](trang-bi/quai-boss-xanh-roi-do.md)
 - [Sát thương quái thường và boss xanh](trang-bi/quai-sat-thuong-boss-xanh.md) (kèm bảng máu, kinh nghiệm và ngũ hành quái)
+- [Phòng thủ vật lý và Ngũ Độc luyện công một mình](trang-bi/phong-thu-vat-ly-va-ngu-doc-solo.md) (vì sao đồ PTVL đắt, giá chợ 2004)
 - [Đồ xanh có dòng Kỹ năng vốn có](trang-bi/do-xanh-ky-nang-von-co.md) và [phần bổ sung](trang-bi/do-xanh-ky-nang-von-co-bo-sung.md)
 - [Ngựa](trang-bi/ngua.md)
 
