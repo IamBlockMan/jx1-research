@@ -46,19 +46,9 @@ Bài nhiệm vụ 90 ghi yêu cầu 90 cấp, danh vọng cấp 5 trở lên; ng
 
 **Lời kể người chơi Việt (nhớ lại, chưa có bài cũ xác nhận):** Cái Bang quanh cấp 50 còn yếu nên thường phải rủ thêm người. Có người nghe kể dùng một loại phù để đưa bạn vào cung giúp; nhiều khả năng là **Tâm Tâm Tương Ánh Phù**, loại đưa người dùng tới cạnh vợ hoặc chồng trong game.
 
-## Các phái khác: nội dung chính
+## Chín phái còn lại
 
-Tóm từ trang giới thiệu môn phái của VNG, loạt bài 17173 và blog người chơi.[1][3][5] Chưa đủ chi tiết như Cái Bang.
-
-| Phái | Những mốc đã rõ |
-|---|---|
-| Thiếu Lâm | 10: lấy Kim Liên Hoa ở Mộc Nhân Hạng; 20: đánh Man Di ở Tây Phục Ngưu Sơn; 30: đoạt lại Tâm Kinh ở Kim Quang động; 40: mật thất và 5 câu hỏi; 50: gà quay, rừng thông; xuất sư: La Hán trận, 4 tín vật |
-| Thiên Vương | 10: Kê Huyết Thạch; 50: thủy quái Động Đình hồ; xuất sư: Thiên Vương Di Thư |
-| Võ Đang | 10: hỏi đáp Đạo Đức Kinh; 20: Thiên Tàm Đạo Bào; 30: hái 5 cây có tính giờ; 40: đưa thư; 50: diệt cướp, phát bạc; xuất sư: 3 rương |
-| Đường Môn | Xuất sư: chọn nhầm rương bị phạt 4 vạn lượng |
-| Thiên Nhẫn | Xuất sư: 5 thanh kiếm và 4 khẩu lệnh ở Thánh động |
-| Nga My | Xuất sư: tìm Yên Ngọc Chỉ Hoàn |
-| Ngũ Độc, Thúy Yên, Côn Lôn | Chưa có chi tiết đủ tin để ghi |
+Từng mốc của Thiếu Lâm, Thiên Vương, Đường Môn, Ngũ Độc, Nga My, Thúy Yên, Thiên Nhẫn, Võ Đang, Côn Lôn, kèm tọa độ, mẹo và chỗ các nguồn lệch nhau: xem [Nhiệm vụ môn phái: chi tiết chín phái](mon-phai-chi-tiet.md).
 
 Tên nhiệm vụ 90 theo bản Trung: Thiên Vương 暮雪悲恋, Thiếu Lâm 弟子争雄, Đường Môn 嫁祸一尘, Ngũ Độc 奇毒阴阳笑, Nga My 峨嵋天书, Thúy Yên 段思成之恋, Thiên Nhẫn 捕捉灵雕, Cái Bang 界无邪之忧, Võ Đang 周云泉家书, Côn Lôn 私换秘笈.[1][2]
 
@@ -72,7 +62,7 @@ Mỗi phái có một nhiệm vụ ký danh, là nhiệm vụ thế giới làm 
 - **Nga My:** 3 trạm hỏi đáp rồi xông trận lấy Bạch Ngọc Như Ý.
 - **Thúy Yên:** vào Hoa Khôi Trận lấy Tình Hoa.
 - **Cái Bang:** 4 món từ 4 người ở Dương Châu.
-- **Thiên Nhẫn:** Vũ Vương Kiếm ở Hoa Sơn.
+- **Thiên Nhẫn:** lấy Vũ Vương Kiếm ở Hoa Sơn (coi chừng kiếm giả).
 - **Võ Đang:** mê cung Tĩnh Để (đáy giếng).
 - **Côn Lôn:** bắt Kim Tơ Hầu bằng Sơn Lý Hồng.
 - **Thiếu Lâm:** Quảng Hoắc Hương và Kiên Tĩnh Thạch.
@@ -86,7 +76,7 @@ Mỗi phái có một nhiệm vụ ký danh, là nhiệm vụ thế giới làm 
 ## Chưa tìm được
 
 - Cẩm nang nhiệm vụ môn phái gốc trên volam.zing.vn, volam.com.vn.
-- Tỉ lệ rơi vật phẩm nhiệm vụ (ví dụ Kim Liên Hoa).
+- Tỉ lệ rơi chính thức của vật phẩm nhiệm vụ. Các con số phần trăm trong bài chi tiết là do người chơi ước lượng.
 - Cấp, máu của quái nhiệm vụ theo tài liệu công khai.
 - Khi đi tổ đội, vật phẩm nhiệm vụ được tính cho ai.
 

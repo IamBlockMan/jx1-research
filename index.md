@@ -37,7 +37,7 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 ### Nhiệm vụ
 
 - [Dã Tẩu](nhiem-vu/da-tau.md)
-- [Nhiệm vụ môn phái](nhiem-vu/mon-phai.md) (nhập môn, xuất sư, trùng phản, ký danh, kỹ năng 90)
+- [Nhiệm vụ môn phái](nhiem-vu/mon-phai.md) (nhập môn, xuất sư, trùng phản, kỹ năng 90; trọn chuỗi Cái Bang) và [chi tiết chín phái còn lại](nhiem-vu/mon-phai-chi-tiet.md)
 - [Nhiệm vụ Hoàng Kim](nhiem-vu/hoang-kim.md)
 - [Phúc Duyên và Danh Vọng](nhiem-vu/phuc-duyen-danh-vong.md)
 - [Hàn Ngư Ông và quái mạnh quanh các thôn](nhiem-vu/han-ngu-ong-quai-manh-o-thon.md)
@@ -73,10 +73,6 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 ## Cảm ơn
 
 Các đoạn ghi **Bổ sung** dựa nhiều vào bài sưu tầm trên teen9xclub, movodanh, blog volamtruyenkyfree và Phú Xuân Huế, cùng kênh YouTube [Đức Đại Điểu](https://www.youtube.com/@DucDaiDieu). Bài gốc tiếng Trung chủ yếu từ 17173, 52pk và Sina.
-
-## Đang soạn
-
-Chi tiết từng bước nhiệm vụ của chín môn phái còn lại (hiện mới đủ Cái Bang).
 
 ## Góp ý
 
