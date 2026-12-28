@@ -37,13 +37,16 @@ Tư liệu do người chơi soạn về Võ Lâm Truyền Kỳ 1 (JX Online 1, 
 ### Nhiệm vụ
 
 - [Dã Tẩu](nhiem-vu/da-tau.md)
+- [Nhiệm vụ môn phái](nhiem-vu/mon-phai.md) (nhập môn, xuất sư, trùng phản, ký danh, kỹ năng 90)
 - [Nhiệm vụ Hoàng Kim](nhiem-vu/hoang-kim.md)
 - [Phúc Duyên và Danh Vọng](nhiem-vu/phuc-duyen-danh-vong.md)
 - [Hàn Ngư Ông và quái mạnh quanh các thôn](nhiem-vu/han-ngu-ong-quai-manh-o-thon.md)
+- [Tốc độ lên cấp và bãi luyện theo cấp](nhiem-vu/toc-do-len-cap.md)
 
 ### Trang bị và rơi đồ
 
 - [Đồ tím (trang bị Huyền Tinh)](trang-bi/do-tim.md)
+- [Bộ Kim Phong](trang-bi/kim-phong.md) (Hoàng Kim dùng chung từ nhiệm vụ Long Ngũ)
 - [Quái, boss xanh và rơi đồ](trang-bi/quai-boss-xanh-roi-do.md)
 - [Sát thương quái thường và boss xanh](trang-bi/quai-sat-thuong-boss-xanh.md) (kèm bảng máu, kinh nghiệm và ngũ hành quái)
 - [Phòng thủ vật lý và Ngũ Độc luyện công một mình](trang-bi/phong-thu-vat-ly-va-ngu-doc-solo.md) (vì sao đồ PTVL đắt, giá chợ 2004)
@@ -73,7 +76,7 @@ Các đoạn ghi **Bổ sung** dựa nhiều vào bài sưu tầm trên teen9xcl
 
 ## Đang soạn
 
-Nhiệm vụ môn phái, tốc độ lên cấp.
+Chi tiết từng bước nhiệm vụ của chín môn phái còn lại (hiện mới đủ Cái Bang).
 
 ## Góp ý
 
