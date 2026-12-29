@@ -168,6 +168,25 @@ Một mẹo người chơi TQ (17173, 12/1/2007): khi hút hoặc khảm, Thủy
 | Trung bình | Như trên, thêm PTVL ở dòng cuối với PC6 + HT4–5 + 3–5 TTT |
 | Cao | Phôi 6 dòng rơi từ Mạc Bắc. PTVL bằng PC6–7 + HT5–6 + 8 TTT. Theo forum 2008, "đại gia" dùng 2 HT5 + 12 TTT + 4 PDĐ cho PTVL 25 |
 
+> **Bổ sung: nguyên liệu cho từng dòng** (người chơi Việt Nam, [blog BinhDuongOnlineS 16/09/2007](https://vltk4binhduongonlines.blogspot.com/2007/09/cng-thc-p-vi-dng-c-bn-phn-i.html)):
+
+| Dòng | Lấy (hút) dòng | Khảm |
+|---|---|---|
+| Hút máu/nội lực trên vũ khí | HT3 + 1 TT + 7 PDL | HT3 + 2 TT + 6 PDL |
+| "TDXC" ở hiện 1 (có lẽ là tốc độ xuất chiêu) | HT3 + 6 PDL | HT3 + 6 PDL |
+| Sinh lực, nội lực, thể lực | HT3 + 6 PDL | HT3 + 1 TT + 4 PDL |
+| "TGPH" | HT3 + 4 PDL | HT3 + 6 PDL |
+| Phục hồi sinh lực | HT3 + 6 PDL | HT3 + 1 TT + 4 PDL |
+| Kháng hỏa, băng, độc | HT3 + 6 PDL | HT3 + 1 TT + 6 PDL |
+| Thời gian làm chậm, choáng, trúng độc | HT3 + 4 PDL | HT3 + 1 TT + 6 PDL |
+| Băng sát | HT5 + 4 TT + 4 PDL | HT5 + 6 TT + 2 PDL, ra khoảng 60–90 |
+| Phòng thủ vật lý | HT5 + 6 TT + 2 PDL | như bên, ra 20–25% |
+| Kháng lôi | HT5 + 4 TT + 4 PDL | HT5 + 6 TT + 2 PDL |
+| Hỏa, băng, lôi sát nội công | HT5 + 4 TT + 4 PDL | HT5 + 6 TT + 2 PDL |
+| Độc sát | HT3 + 2 TT + 6 PDL | HT5 + 2 TT + 6 PDL, ra 45–50 |
+
+HT = Huyền Tinh, TT = Thủy Tinh, PDL = Phúc Duyên Lộ. Bài gốc viết tắt và không giải thích, nên các chữ đầy đủ ở đây là cách hiểu theo thói quen gọi của người chơi. Bài không nêu cấp khoáng thạch, tỉ lệ thành công hay loại Phúc Duyên Lộ, và chỉ là kinh nghiệm của một người. Điểm đáng chú ý: dòng thường chỉ cần Huyền Tinh cấp 3, dòng khó mới lên cấp 5 và tốn nhiều Thủy Tinh hơn.
+
 **Phối đồ:** người chơi TQ năm 2005–2006 phổ biến cách phối An Bang/Định Quốc (để kích hiệu ứng bộ và trang sức) với đồ tím ở các ô còn lại. Một bài trên 17173 (2005) mô tả bộ "Định Quốc + dây chuyền Tam Thanh + đồ tím". Ở VN, đồ tím dần thay chỗ HK thường từ TNGH. Bản VN không có nguồn chính thức nào về "bộ mẫu theo môn phái".
 
 > **Bổ sung: đồ tím so với Hoàng Kim** (người chơi Trung Quốc, 2005):
